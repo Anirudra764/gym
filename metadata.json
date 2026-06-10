@@ -1,0 +1,6 @@
+{
+  "name": "247 Gym – The Fitness District",
+  "description": "Dubai's premier 24/7 gym in Oud Metha. Open every hour of every day, showcasing world-class strength equipment, martial arts programs, certified coaches, and an empowering fitness community.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

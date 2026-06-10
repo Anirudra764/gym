@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%" style="background: transparent;">
+  <defs>
+    <!-- Google Fonts Import for Bebas Neue inside the SVG -->
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Montserrat:wght@900&amp;display=swap');
+      .font-bebas {
+        font-family: 'Bebas Neue', sans-serif;
+      }
+      .font-montserrat {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 900;
+      }
+      
+      /* Smooth animated glow effect */
+      @keyframes gold-shimmer {
+        0% { filter: drop-shadow(0 0 4px rgba(245, 158, 11, 0.2)); }
+        50% { filter: drop-shadow(0 0 16px rgba(245, 158, 11, 0.45)); }
+        100% { filter: drop-shadow(0 0 4px rgba(245, 158, 11, 0.2)); }
+      }
+      .shimmer {
+        animation: gold-shimmer 4s ease-in-out infinite;
+      }
+    </style>
+
+    <!-- Metallic Steel Chrome Gradients -->
+    <linearGradient id="chrome-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0f3f8" />
+      <stop offset="20%" stop-color="#9ca3af" />
+      <stop offset="40%" stop-color="#e5e7eb" />
+      <stop offset="60%" stop-color="#4b5563" />
+      <stop offset="80%" stop-color="#f3f4f6" />
+      <stop offset="100%" stop-color="#1f2937" />
+    </linearGradient>
+
+    <linearGradient id="barbell-shaft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#374151" />
+      <stop offset="50%" stop-color="#d1d5db" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+
+    <!-- Hot Warm Red/Pink Gradient -->
+    <linearGradient id="warm-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF3366" />
+      <stop offset="100%" stop-color="#D91B5C" />
+    </linearGradient>
+
+    <!-- Cool Neon Blue Gradient -->
+    <linearGradient id="cool-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0369A1" />
+    </linearGradient>
+
+    <!-- Gold Text Gradient -->
+    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+
+    <!-- Shield Border Gradient -->
+    <linearGradient id="shield-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF3366" />
+      <stop offset="50%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+
+    <!-- Subtle Drop Shadows -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.85" />
+    </filter>
+  </defs>
+
+  <!-- Outer Shield Badge Container -->
+  <g filter="url(#shadow)" class="shimmer">
+    
+    <!-- Metallic Beveled Rim -->
+    <path d="M 250,50 L 390,75 C 415,75 440,110 435,175 C 425,295 360,390 250,445 C 140,390 75,295 65,175 C 60,110 85,75 110,75 Z" 
+          fill="#111827" stroke="url(#shield-border)" stroke-width="6" stroke-linejoin="round" />
+          
+    <path d="M 250,56 L 382,80 C 404,80 426,111 422,170 C 413,281 352,370 250,422 C 148,370 87,281 78,170 C 74,111 96,80 118,80 Z" 
+          fill="#05070a" stroke="#1f2937" stroke-width="2" />
+
+    <!-- Barbell Left Specular Detail -->
+    <g transform="translate(130, 160)">
+      <!-- Left Plate 1-->
+      <rect x="-10" y="-35" width="6" height="70" rx="3" fill="url(#chrome-grad)" stroke="#111" stroke-width="0.5" />
+      <!-- Left Plate 2-->
+      <rect x="-18" y="-25" width="6" height="50" rx="2" fill="url(#chrome-grad)" stroke="#111" stroke-width="0.5" />
+      <!-- Left Plate 3-->
+      <rect x="-24" y="-18" width="5" height="36" rx="2.5" fill="url(#chrome-grad)" stroke="#111" stroke-width="0.5" />
+      <!-- Collar -->
+      <rect x="-2" y="-12" width="7" height="24" rx="2" fill="url(#chrome-grad)" />
+      <!-- Shaft connector -->
+      <rect x="5" y="-6" width="30" height="12" fill="url(#barbell-shaft)" stroke="#111" stroke-width="0.5" />
+      <!-- Shaft lock -->
+      <rect x="35" y="-8" width="5" height="16" fill="url(#chrome-grad)" />
+    </g>
+
+    <!-- Barbell Right Specular Detail -->
+    <g transform="translate(370, 160)">
+      <!-- Right Plate 1-->
+      <rect x="4" y="-35" width="6" height="70" rx="3" fill="url(#chrome-grad)" stroke="#111" stroke-width="0.5" />
+      <!-- Right Plate 2-->
+      <rect x="12" y="-25" width="6" height="50" rx="2" fill="url(#chrome-grad)" stroke="#111" stroke-width="0.5" />
+      <!-- Right Plate 3-->
+      <rect x="19" y="-18" width="5" height="36" rx="2.5" fill="url(#chrome-grad)" stroke="#111" stroke-width="0.5" />
+      <!-- Collar -->
+      <rect x="-5" y="-12" width="7" height="24" rx="2" fill="url(#chrome-grad)" />
+      <!-- Shaft connector -->
+      <rect x="-35" y="-6" width="30" height="12" fill="url(#barbell-shaft)" stroke="#111" stroke-width="0.5" />
+      <!-- Shaft lock -->
+      <rect x="-40" y="-8" width="5" height="16" fill="url(#chrome-grad)" />
+    </g>
+
+    <!-- Isometric Chevron Graphics (Center) -->
+    <!-- Top Bold Chevron (Folded M Shape) -->
+    <path d="M 200,140 L 250,110 L 300,140 L 300,185 L 280,173 L 280,150 L 250,132 L 220,150 L 220,185 L 200,173 Z" 
+          fill="url(#warm-grad)" filter="drop-shadow(0 4px 8px rgba(255,51,102,0.45))" />
+          
+    <path d="M 230,173 L 250,161 L 270,173 L 270,195 L 250,207 L 230,195 Z" 
+          fill="none" />
+
+    <!-- Bottom Downward Neon Blue Chevron -->
+    <path d="M 238,205 L 250,198 L 262,205 L 250,212 Z M 225,212 L 250,197 L 275,212 L 250,227 Z" 
+          fill="url(#cool-grad)" opacity="0.1" />
+
+    <path d="M 250,178 L 285,199 L 285,217 L 250,196 L 215,217 L 215,199 Z" 
+          fill="url(#cool-grad)" filter="drop-shadow(0 4px 8px rgba(56,189,248,0.4))" />
+
+    <!-- "247 GYM" Text Wordmark -->
+    <g transform="translate(250, 290)">
+      <!-- Custom Styled Text -->
+      <text class="font-bebas text-center" font-size="78" text-anchor="middle" letter-spacing="1">
+        <tspan fill="url(#cool-grad)" font-weight="900">24</tspan><tspan fill="url(#warm-grad)">7</tspan> <tspan fill="url(#cool-grad)">GYM</tspan>
+      </text>
+    </g>
+
+    <!-- "THE FITNESS DISTRICT" Sub-text -->
+    <g transform="translate(250, 345)">
+      <rect x="-140" y="-18" width="280" height="24" rx="4" fill="#000000" opacity="0.65" />
+      <text class="font-montserrat" font-size="14.5" text-anchor="middle" fill="#FFFFFF" letter-spacing="5.5" font-weight="900">
+        THE FITNESS DISTRICT
+      </text>
+    </g>
+    
+    <!-- Outer Shield Aesthetic Screw Rivets (Chrome dots) -->
+    <circle cx="120" cy="95" r="4" fill="url(#chrome-grad)" />
+    <circle cx="380" cy="95" r="4" fill="url(#chrome-grad)" />
+    <circle cx="250" cy="425" r="4" fill="url(#chrome-grad)" />
+  </g>
+</svg>
