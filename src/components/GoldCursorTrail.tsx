@@ -54,13 +54,12 @@ export default function GoldCursorTrail() {
     resizeCanvas();
     window.addEventListener("resize", resizeCanvas);
 
-    // Color palette for golden energetic look
-    const goldGradients = [
-      "rgba(251, 191, 36, ",  // amber-400
-      "rgba(245, 158, 11, ",  // amber-500
-      "rgba(217, 119, 6, ",   // amber-600
-      "rgba(252, 211, 77, ",  // amber-300
-      "rgba(255, 254, 243, "   // brilliant light gold
+    // Color palette for brand energetic look (Hot Red, Electric Blue, Violet Purple, Pure White)
+    const brandGradients = [
+      "rgba(232, 38, 74, ",   // Hot Red
+      "rgba(30, 111, 217, ",  // Electric Blue
+      "rgba(123, 53, 193, ",  // Violet Purple
+      "rgba(255, 255, 255, "  // Pure White
     ];
 
     // Create explosion function
@@ -69,7 +68,7 @@ export default function GoldCursorTrail() {
         const angle = Math.random() * Math.PI * 2;
         const speed = 1.5 + Math.random() * 4.5;
         const radius = 1.5 + Math.random() * 3;
-        const color = goldGradients[Math.floor(Math.random() * goldGradients.length)];
+        const color = brandGradients[Math.floor(Math.random() * brandGradients.length)];
         
         particlesRef.current.push({
           x,
@@ -165,16 +164,31 @@ export default function GoldCursorTrail() {
           ctx.beginPath();
           ctx.arc(pt.x, pt.y, size, 0, Math.PI * 2);
           
-          // Outer gold glowing halo for top elements
-          if (i < 4) {
+          // Outer brand glowing halo for top elements
+          if (i < 3) {
             ctx.shadowBlur = 12;
-            ctx.shadowColor = "rgba(245, 158, 11, 0.8)";
+            ctx.shadowColor = "rgba(232, 38, 74, 0.8)";
+          } else if (i < 7) {
+            ctx.shadowBlur = 12;
+            ctx.shadowColor = "rgba(30, 111, 217, 0.8)";
           } else {
-            ctx.shadowBlur = 0;
+            ctx.shadowBlur = 12;
+            ctx.shadowColor = "rgba(123, 53, 193, 0.8)";
           }
 
-          // Cycle gradients based on index
-          ctx.fillStyle = `rgba(251, 191, 36, ${alpha})`;
+          // Cycle gradients based on index: Red -> Blue -> Purple
+          let colorString = "232, 38, 74"; // Default Red
+          if (i === 0) {
+            colorString = "255, 255, 255"; // White tip
+          } else if (i < 4) {
+            colorString = "232, 38, 74";   // Hot Red
+          } else if (i < 7) {
+            colorString = "30, 111, 217";  // Electric Blue
+          } else {
+            colorString = "123, 53, 193";  // Violet Purple
+          }
+
+          ctx.fillStyle = `rgba(${colorString}, ${alpha})`;
           ctx.fill();
         }
         
@@ -208,7 +222,7 @@ export default function GoldCursorTrail() {
         // Dynamic glow on flying sparkles
         if (p.alpha > 0.4) {
           ctx.shadowBlur = 8;
-          ctx.shadowColor = "rgba(251, 191, 36, 0.6)";
+          ctx.shadowColor = p.color + "0.6)";
         } else {
           ctx.shadowBlur = 0;
         }

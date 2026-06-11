@@ -199,8 +199,8 @@ export default function FacilitiesRedesign() {
       {/* Immersive lentement animated gradient mesh background */}
       <div className="absolute inset-0 bg-[#050505] z-0 overflow-hidden">
         {/* Subtle glowing moving mesh blobs */}
-        <div className="absolute top-[-10%] right-[-10%] w-[50vw] h-[50vw] rounded-full bg-gradient-radial from-[#ff7a00]/5 to-transparent blur-[160px] animate-mesh-slow pointer-events-none" />
-        <div className="absolute bottom-[-20%] left-[-10%] w-[60vw] h-[60vw] rounded-full bg-gradient-radial from-[#ff7a00]/3 to-transparent blur-[200px] animate-mesh-medium pointer-events-none" />
+        <div className="absolute top-[-10%] right-[-10%] w-[50vw] h-[50vw] rounded-full bg-gradient-radial from-[#E8264A]/5 to-transparent blur-[160px] animate-mesh-slow pointer-events-none" />
+        <div className="absolute bottom-[-20%] left-[-10%] w-[60vw] h-[60vw] rounded-full bg-gradient-radial from-[#1E6FD9]/3 to-transparent blur-[200px] animate-mesh-medium pointer-events-none" />
       </div>
 
       {/* Floating Diagonal Energy Trail Particles */}
@@ -208,7 +208,7 @@ export default function FacilitiesRedesign() {
         {particles.map((p) => (
           <div
             key={p.id}
-            className="absolute rounded-full bg-gradient-radial from-[#ff7a00]/15 via-[#ff7a00]/3 to-transparent blur-3xl pointer-events-none select-none mix-blend-screen"
+            className="absolute rounded-full bg-gradient-radial from-[#E8264A]/15 via-[#1E6FD9]/3 to-transparent blur-3xl pointer-events-none select-none mix-blend-screen"
             style={{
               left: `${p.x}%`,
               top: `${p.y}%`,
@@ -245,19 +245,19 @@ export default function FacilitiesRedesign() {
                 {/* Visual Icon Box */}
                 <div 
                   ref={(el) => { iconRefs.current[idx] = el; }}
-                  className="relative w-14 h-14 rounded-full bg-neutral-950 border border-white/[0.08] group-hover:border-[#ff7a00]/30 flex items-center justify-center text-2xl text-neutral-400 group-hover:text-[#ff7a00] mb-8 transition-all duration-300 relative overflow-hidden"
+                  className="relative w-14 h-14 rounded-full bg-neutral-950 border border-white/[0.08] group-hover:border-[#1E6FD9]/30 flex items-center justify-center text-2xl text-neutral-400 group-hover:text-[#1E6FD9] mb-8 transition-all duration-300 relative overflow-hidden"
                 >
                   {/* Glowing background ripple expansion */}
-                  <span className="absolute inset-0 bg-[#ff7a00]/0 group-hover:bg-[#ff7a00]/5 group-hover:scale-125 rounded-full transition-all duration-500" />
+                  <span className="absolute inset-0 bg-[#E8264A]/0 group-hover:bg-[#E8264A]/5 group-hover:scale-125 rounded-full transition-all duration-500" />
                   
                   {/* Moving ripple element */}
-                  <span className="absolute w-full h-full rounded-full border border-[#ff7a00]/0 group-hover:border-[#ff7a00]/25 group-hover:animate-icon-glow-ring pointer-events-none z-0" />
+                  <span className="absolute w-full h-full rounded-full border border-[#E8264A]/0 group-hover:border-[#E8264A]/25 group-hover:animate-icon-glow-ring pointer-events-none z-0" />
                   
                   <i className={`${fac.icon} relative z-10 transition-transform duration-500 group-hover:rotate-6 text-xl sm:text-2xl`} />
                 </div>
 
                 {/* Card Title */}
-                <h3 className="font-bebas text-2xl sm:text-3xl text-white tracking-wide uppercase mb-4 transition-colors duration-400 group-hover:text-[#ff7a00]">
+                <h3 className="font-bebas text-2xl sm:text-3xl text-white tracking-wide uppercase mb-4 transition-colors duration-400 group-hover:text-[#E8264A]">
                   {fac.title}
                 </h3>
 
@@ -271,7 +271,7 @@ export default function FacilitiesRedesign() {
                       key={i} 
                       className="flex items-start gap-2.5 text-xs sm:text-[13px] text-neutral-400 leading-normal"
                     >
-                      <span className="text-[#ff7a00] font-black text-sm relative top-[-1px] transition-transform duration-300 group-hover:translate-x-1">
+                      <span className="text-[#E8264A] font-black text-sm relative top-[-1px] transition-transform duration-300 group-hover:translate-x-1">
                         ›
                       </span>
                       <span className="group-hover:text-neutral-300 transition-colors duration-300">{item}</span>
@@ -281,7 +281,7 @@ export default function FacilitiesRedesign() {
               </div>
 
               {/* Bottom decorative amber accents */}
-              <div className="absolute bottom-0 left-0 w-0 h-[1.5px] bg-[#ff7a00] group-hover:w-full transition-all duration-500" />
+              <div className="absolute bottom-0 left-0 w-0 h-[1.5px] bg-gradient-to-r from-[#E8264A] to-[#1E6FD9] group-hover:w-full transition-all duration-500" />
             </div>
           );
         })}

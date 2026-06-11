@@ -63,11 +63,11 @@ function SkillBar({ label, targetValue, triggerReanimate }: SkillBarProps) {
     <div className="mb-3.5" ref={barRef}>
       <div className="flex justify-between items-center text-[11px] uppercase tracking-wider font-accent text-neutral-400 mb-1">
         <span className="font-semibold">{label}</span>
-        <span className="font-mono text-[#C9A84C] font-bold">{value}%</span>
+        <span className="font-mono text-[#E8264A] font-bold">{value}%</span>
       </div>
       <div className="w-full h-1.5 bg-neutral-900 rounded-full overflow-hidden border border-white/5 p-[1px]">
         <div 
-          className="h-full bg-gradient-to-r from-[#C9A84C] via-[#E2C775] to-amber-500 rounded-full transition-all duration-1000 ease-out shadow-[0_0_8px_rgba(201,168,76,0.5)]"
+          className="h-full bg-gradient-to-r from-[#E8264A] to-[#1E6FD9] rounded-full transition-all duration-1000 ease-out shadow-[0_0_8px_rgba(232,38,74,0.5)]"
           style={{ width: isVisible ? `${targetValue}%` : "0%" }}
         />
       </div>
@@ -235,42 +235,42 @@ export default function PersonalTrainersSection() {
       className="py-24 relative overflow-hidden trainers-diagonal-pat"
     >
       {/* Background elegant flare */}
-      <div className="absolute top-0 left-1/4 w-[400px] h-[400px] bg-amber-500/5 rounded-full blur-[120px] pointer-events-none select-none" />
-      <div className="absolute bottom-0 right-1/4 w-[400px] h-[400px] bg-orange-600/5 rounded-full blur-[120px] pointer-events-none select-none" />
+      <div className="absolute top-0 left-1/4 w-[400px] h-[400px] bg-[#1E6FD9]/5 rounded-full blur-[120px] pointer-events-none select-none" />
+      <div className="absolute bottom-0 right-1/4 w-[400px] h-[400px] bg-[#E8264A]/5 rounded-full blur-[120px] pointer-events-none select-none" />
 
       <div className="max-w-7xl mx-auto px-4 md:px-6 relative z-10">
         
         {/* SECTION HEADER REDESIGN */}
         <div className="text-center max-w-4xl mx-auto mb-16 px-4">
-          <span className="font-accent text-xs font-bold text-[#C9A84C] tracking-[0.2em] uppercase block mb-3">
+          <span className="font-accent text-xs font-bold text-[#E8264A] tracking-[0.2em] uppercase block mb-3">
             MEET YOUR COACHES
           </span>
           
           <h2 className="font-bebas text-4xl sm:text-5xl md:text-6xl text-white tracking-wide flex flex-wrap justify-center gap-x-4">
             <span className="relative pb-2 inline-block overflow-hidden">
               <span className="relative z-10">EXPERT</span>
-              <span className="absolute bottom-0 left-0 w-full h-[3px] bg-gradient-to-r from-orange-500 to-[#C9A84C] animate-wipe-underline drop-shadow-[0_0_8px_#F97316]" />
+              <span className="absolute bottom-0 left-0 w-full h-[3px] bg-gradient-to-r from-[#E8264A] to-[#1E6FD9] animate-wipe-underline drop-shadow-[0_0_8px_#E8264A]" />
             </span>
             <span className="relative pb-2 inline-block overflow-hidden">
               <span className="relative z-10">TRAINERS.</span>
-              <span className="absolute bottom-0 left-0 w-full h-[3px] bg-gradient-to-r from-orange-500 to-[#C9A84C] animate-wipe-underline [animation-delay:200ms] drop-shadow-[0_0_8px_#F97316]" />
+              <span className="absolute bottom-0 left-0 w-full h-[3px] bg-gradient-to-r from-[#E8264A] to-[#1E6FD9] animate-wipe-underline [animation-delay:200ms] drop-shadow-[0_0_8px_#E8264A]" />
             </span>
             <span className="relative pb-2 inline-block overflow-hidden">
               <span className="relative z-10">REAL</span>
-              <span className="absolute bottom-0 left-0 w-full h-[3px] bg-gradient-to-r from-orange-500 to-[#C9A84C] animate-wipe-underline [animation-delay:400ms] drop-shadow-[0_0_8px_#F97316]" />
+              <span className="absolute bottom-0 left-0 w-full h-[3px] bg-gradient-to-r from-[#E8264A] to-[#1E6FD9] animate-wipe-underline [animation-delay:400ms] drop-shadow-[0_0_8px_#E8264A]" />
             </span>
             <span className="relative pb-2 inline-block overflow-hidden">
               <span className="relative z-10">RESULTS.</span>
-              <span className="absolute bottom-0 left-0 w-full h-[3px] bg-gradient-to-r from-orange-500 to-[#C9A84C] animate-wipe-underline [animation-delay:600ms] drop-shadow-[0_0_8px_#F97316]" />
+              <span className="absolute bottom-0 left-0 w-full h-[3px] bg-gradient-to-r from-[#E8264A] to-[#1E6FD9] animate-wipe-underline [animation-delay:600ms] drop-shadow-[0_0_8px_#E8264A]" />
             </span>
           </h2>
 
           <div className="flex flex-wrap justify-center items-center gap-3 sm:gap-6 mt-8 text-neutral-400 text-xs sm:text-sm font-accent border-t border-white/5 pt-6 select-none">
-            <span className="flex items-center gap-1.5"><span className="text-[#C9A84C] font-bold">✓</span> All Trainers Certified</span>
+            <span className="flex items-center gap-1.5"><span className="text-[#E8264A] font-bold">✓</span> All Trainers Certified</span>
             <span className="text-neutral-800 hidden sm:inline">|</span>
-            <span className="flex items-center gap-1.5"><span className="text-[#C9A84C] font-bold">✓</span> 10+ Years Avg Experience</span>
+            <span className="flex items-center gap-1.5"><span className="text-[#E8264A] font-bold">✓</span> 10+ Years Avg Experience</span>
             <span className="text-neutral-800 hidden sm:inline">|</span>
-            <span className="flex items-center gap-1.5"><span className="text-[#C9A84C] font-bold">✓</span> 300+ Clients Transformed</span>
+            <span className="flex items-center gap-1.5"><span className="text-[#E8264A] font-bold">✓</span> 300+ Clients Transformed</span>
           </div>
         </div>
 
@@ -282,7 +282,7 @@ export default function PersonalTrainersSection() {
                 key={idx}
                 onClick={() => scrollToCard(idx)}
                 className={`h-2 transition-all duration-300 rounded-full cursor-pointer ${
-                  activeIndex === idx ? "w-6 bg-[#C9A84C]" : "w-2 bg-neutral-700 hover:bg-neutral-500"
+                  activeIndex === idx ? "w-6 bg-[#E8264A]" : "w-2 bg-neutral-700 hover:bg-neutral-500"
                 }`}
                 aria-label={`Go to trainer ${idx + 1}`}
               />
@@ -350,7 +350,7 @@ export default function PersonalTrainersSection() {
                               />
                             ) : (
                               <div className="w-full h-full bg-gradient-to-b from-neutral-900 to-black flex items-center justify-center">
-                                <span className="font-bebas text-4xl text-[#C9A84C] tracking-[0.2em]">{tr.initials}</span>
+                                <span className="font-bebas text-4xl text-[#E8264A] tracking-[0.2em]">{tr.initials}</span>
                               </div>
                             )}
 
@@ -378,7 +378,7 @@ export default function PersonalTrainersSection() {
                       </div>
 
                       {/* Years Experience Badges */}
-                      <span className="absolute bottom-2 right-6 bg-black text-[#C9A84C] border border-[#C9A84C]/40 font-accent text-[9.5px] font-bold py-1 px-3 rounded-full uppercase tracking-wider shadow-md select-none z-10">
+                      <span className="absolute bottom-2 right-6 bg-black text-[#E8264A] border border-[#E8264A]/40 font-accent text-[9.5px] font-bold py-1 px-3 rounded-full uppercase tracking-wider shadow-md select-none z-10">
                         {tr.experience}
                       </span>
                     </div>
@@ -388,7 +388,7 @@ export default function PersonalTrainersSection() {
                       <h3 className="font-bebas text-[28px] text-white tracking-wide uppercase leading-tight">
                         {tr.name}
                       </h3>
-                      <p className="font-accent text-[13px] text-[#C9A84C] font-bold uppercase tracking-[0.12em] mt-1">
+                      <p className="font-accent text-[13px] text-[#E8264A] font-bold uppercase tracking-[0.12em] mt-1">
                         {tr.specialty}
                       </p>
                     </div>
@@ -409,8 +409,8 @@ export default function PersonalTrainersSection() {
                     <div className="flex flex-wrap gap-1.5 justify-center mt-5 mb-2 select-none">
                       {tr.certifications.slice(0, 2).map((cert, cIdx) => (
                         <span 
-                          key={cIdx} 
-                          className="bg-[#1A1A1A] border border-[#C9A84C]/30 hover:border-[#C9A84C] px-2.5 py-1 text-[11px] uppercase font-accent text-white rounded-full transition-all duration-300 hover:shadow-[0_0_10px_rgba(201,168,76,0.35)] cursor-default font-semibold"
+                           key={cIdx} 
+                           className="bg-[#1A1A1A] border border-[#E8264A]/30 hover:border-[#E8264A] px-2.5 py-1 text-[11px] uppercase font-accent text-white rounded-full transition-all duration-300 hover:shadow-[0_0_10px_rgba(232,38,74,0.35)] cursor-default font-semibold"
                         >
                           {cert}
                         </span>
@@ -421,7 +421,7 @@ export default function PersonalTrainersSection() {
 
                   {/* BOTTOM SECTION - Hidden panel slide reveal on card hover */}
                   <div className="trainer-bottom-panel select-none">
-                    <div className="text-[11px] text-[#C9A84C] font-accent font-bold mb-2 flex items-center gap-1.5 justify-center">
+                    <div className="text-[11px] text-[#E8264A] font-accent font-bold mb-2 flex items-center gap-1.5 justify-center">
                       <span>🗓</span> Book a session with {tr.name.split(" ")[1]}
                     </div>
                     <a 

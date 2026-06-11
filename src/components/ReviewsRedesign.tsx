@@ -255,32 +255,32 @@ export default function ReviewsRedesign() {
       className="py-28 bg-[#040404] relative overflow-hidden"
     >
       {/* Background patterns */}
-      <div className="absolute inset-0 opacity-10 pointer-events-none bg-[linear-gradient(to_right,rgba(255,122,0,0.02)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,122,0,0.02)_1px,transparent_1px)] bg-[size:44px_44px]" />
+      <div className="absolute inset-0 opacity-10 pointer-events-none bg-[linear-gradient(to_right,rgba(232,38,74,0.02)_1px,transparent_1px),linear-gradient(to_bottom,rgba(232,38,74,0.02)_1px,transparent_1px)] bg-[size:44px_44px]" />
       
       {/* Mouse reactive radial spotlight overlay */}
       <div 
         className="absolute inset-0 pointer-events-none transition-opacity duration-300 z-0 opacity-40 md:opacity-70"
         style={{
-          background: `radial-gradient(450px circle at var(--sec-x, 40%) var(--sec-y, 30%), rgba(255,122,0,0.06) 0%, transparent 80%)`
+          background: `radial-gradient(450px circle at var(--sec-x, 40%) var(--sec-y, 30%), rgba(30,111,217,0.06) 0%, transparent 80%)`
         }}
       />
 
-      {/* Floating stars & orange dust particles */}
-      <div className="absolute top-1/4 right-10 w-[400px] h-[400px] rounded-full bg-[#ff7a00]/3 blur-[120px] pointer-events-none z-0" />
-      <div className="absolute bottom-1/4 left-10 w-[500px] h-[500px] rounded-full bg-orange-600/[0.02] blur-[150px] pointer-events-none z-0" />
+      {/* Floating stars & brand dust particles */}
+      <div className="absolute top-1/4 right-10 w-[400px] h-[400px] rounded-full bg-[#E8264A]/3 blur-[120px] pointer-events-none z-0" />
+      <div className="absolute bottom-1/4 left-10 w-[500px] h-[500px] rounded-full bg-[#1E6FD9]/[0.02] blur-[150px] pointer-events-none z-0" />
 
       {/* Trust metric rating block */}
       <div className="max-w-7xl mx-auto px-4 md:px-6 relative z-10">
 
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="font-accent text-xs font-bold text-[#ff7a00] tracking-widest uppercase block mb-3 animate-pulse">
+          <span className="font-accent text-xs font-bold text-[#E8264A] tracking-widest uppercase block mb-3 animate-pulse">
             WHAT OUR MEMBERS ACHIEVE
           </span>
           <h2 className="font-bebas text-5xl sm:text-7xl text-white tracking-widest uppercase leading-none">
             REAL OUTCOMES. COGNITIVE TRUST.
           </h2>
-          <div className="w-20 h-[2px] bg-gradient-to-r from-transparent via-[#ff7a00] to-transparent mx-auto mt-5" />
+          <div className="w-20 h-[2px] bg-gradient-to-r from-transparent via-[#E8264A] to-transparent mx-auto mt-5" />
           <p className="mt-5 text-neutral-400 font-sans text-sm sm:text-base max-w-lg mx-auto">
             Explore authentic transformation stories, real Google reviews, and verified member performance led by our fully certified wellness elite.
           </p>
@@ -294,11 +294,11 @@ export default function ReviewsRedesign() {
             { value: `${reviewCount}+`, label: "Google Reviews" },
             { value: `${starsRating.toFixed(1)} / 5.0`, label: "Average Rating" }
           ].map((stat, idx) => (
-            <div key={idx} className="bg-neutral-900/40 backdrop-blur-md border border-white/[0.04] p-5 sm:p-6 rounded-2xl text-center shadow-lg hover:border-[#ff7a00]/30 transition-colors duration-300">
+            <div key={idx} className="bg-neutral-900/40 backdrop-blur-md border border-white/[0.04] p-5 sm:p-6 rounded-2xl text-center shadow-lg hover:border-[#1E6FD9]/30 transition-colors duration-300">
               <span className="font-bebas text-3xl sm:text-5xl text-white block tracking-widest font-bold">
                 {stat.value}
               </span>
-              <span className="font-accent text-[10px] sm:text-xs text-[#ff7a00] uppercase tracking-wider font-bold block mt-2">
+              <span className="font-accent text-[10px] sm:text-xs text-[#1E6FD9] uppercase tracking-wider font-bold block mt-2">
                 {stat.label}
               </span>
             </div>
@@ -326,7 +326,7 @@ export default function ReviewsRedesign() {
                   cx="56" 
                   cy="56" 
                   r="48" 
-                  className="stroke-[#ff7a00] fill-none drop-shadow-[0_0_8px_rgba(255,122,0,0.5)]" 
+                  className="stroke-[#E8264A] fill-none drop-shadow-[0_0_8px_rgba(232,38,74,0.5)]" 
                   strokeWidth="6" 
                   strokeDasharray="301.6"
                   initial={{ strokeDashoffset: 301.6 }}
@@ -347,7 +347,7 @@ export default function ReviewsRedesign() {
 
             {/* Text description */}
             <div className="text-center md:text-left">
-              <div className="flex gap-1.5 justify-center md:justify-start text-[#ff7a00] mb-2.5">
+              <div className="flex gap-1.5 justify-center md:justify-start text-[#E8264A] mb-2.5">
                 {[1, 2, 3, 4, 5].map((star) => (
                   <i key={star} className="fa-solid fa-star hero-rating-star text-sm shadow-sm" />
                 ))}
@@ -378,7 +378,7 @@ export default function ReviewsRedesign() {
                   {isActive && (
                     <motion.div
                       layoutId="activeReviewsCategoryTab"
-                      className="absolute inset-0 bg-[#ff7a00] rounded-xl shadow-[0_4px_15px_rgba(255,122,0,0.3)] z-0"
+                      className="absolute inset-0 bg-[#E8264A] rounded-xl shadow-[0_4px_15px_rgba(232,38,74,0.3)] z-0"
                       transition={{ type: "spring", stiffness: 380, damping: 28 }}
                     />
                   )}
@@ -406,23 +406,23 @@ export default function ReviewsRedesign() {
                   exit={{ opacity: 0, y: 30, scale: 0.96 }}
                   transition={{ delay: idx * 0.08, duration: 0.5, ease: "easeOut" }}
                   className={`review-card group relative p-6 sm:p-7 rounded-2xl bg-neutral-900/30 backdrop-blur-md border border-white/[0.03] transition-all duration-500 flex flex-col justify-between hover:translate-y-[-10px] ${
-                    isHighlighted ? "border-[#ff7a00]/60 ring-1 ring-[#ff7a00]/30 shadow-[0_0_30px_rgba(255,122,0,0.15)] scale-[1.01]" : ""
+                    isHighlighted ? "border-[#E8264A]/60 ring-1 ring-[#E8264A]/30 shadow-[0_0_30px_rgba(232,38,74,0.15)] scale-[1.01]" : ""
                   }`}
                 >
                   {/* Google Glowing background logo watermark */}
-                  <i className="fa-brands fa-google text-[#ff7a00]/[0.02] text-8xl absolute top-4 right-4 pointer-events-none group-hover:text-[#ff7a00]/[0.05] transition-colors duration-500" />
+                  <i className="fa-brands fa-google text-[#E8264A]/[0.02] text-8xl absolute top-4 right-4 pointer-events-none group-hover:text-[#E8264A]/[0.05] transition-colors duration-500" />
 
                   <div>
                     {/* Header: Google Stars, Time, Verified Label */}
                     <div className="flex justify-between items-center mb-5 relative z-10">
-                      <div className="flex gap-1 text-[#ff7a00] text-xs">
+                      <div className="flex gap-1 text-[#E8264A] text-xs">
                         {Array.from({ length: rev.rating }).map((_, i) => (
                           <i key={i} className="fa-solid fa-star" />
                         ))}
                       </div>
 
                       {/* Google Verified Indicator checks itself upon layout load */}
-                      <div className="flex items-center gap-1 bg-[#ff7a00]/10 border border-[#ff7a00]/20 px-2.5 py-1 rounded-full text-emerald-400 font-accent text-[9px] font-black tracking-widest uppercase">
+                      <div className="flex items-center gap-1 bg-[#1E6FD9]/10 border border-[#1E6FD9]/20 px-2.5 py-1 rounded-full text-emerald-400 font-accent text-[9px] font-black tracking-widest uppercase">
                         <motion.i 
                           initial={{ scale: 0 }}
                           animate={{ scale: 1 }}
@@ -439,7 +439,7 @@ export default function ReviewsRedesign() {
                         initial={{ scale: 0, rotate: -20 }}
                         animate={{ scale: 1, rotate: 0 }}
                         transition={{ delay: idx * 0.1, type: "spring" }}
-                        className="absolute -top-4 -left-2 text-7xl text-[#ff7a00]/10 font-serif leading-none select-none group-hover:text-[#ff7a00]/20 transition-colors duration-300"
+                        className="absolute -top-4 -left-2 text-7xl text-[#E8264A]/10 font-serif leading-none select-none group-hover:text-[#E8264A]/20 transition-colors duration-300"
                       >
                         “
                       </motion.span>
@@ -464,7 +464,7 @@ export default function ReviewsRedesign() {
                       
                       {/* Play Button */}
                       <div className="absolute inset-0 flex flex-col items-center justify-center">
-                        <div className="w-10 h-10 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 flex items-center justify-center text-white scale-100 group-hover/video:scale-110 shadow-lg animate-pulse transition-transform duration-300">
+                        <div className="w-10 h-10 rounded-full bg-gradient-to-r from-[#E8264A] to-[#1E6FD9] flex items-center justify-center text-white scale-100 group-hover/video:scale-110 shadow-lg animate-pulse transition-transform duration-300">
                           <i className="fa-solid fa-play text-xs ml-0.5" />
                         </div>
                         <span className="text-[8px] font-accent text-white uppercase tracking-widest font-black mt-2 drop-shadow-md">
@@ -477,7 +477,7 @@ export default function ReviewsRedesign() {
                   {/* Card Footer: Metadata info */}
                   <div className="mt-4 pt-4 border-t border-white/[0.03] flex justify-between items-center relative z-10">
                     <div>
-                      <span className="font-bebas text-lg font-bold text-white tracking-widest block uppercase group-hover:text-[#ff7a00] transition-colors">
+                      <span className="font-bebas text-lg font-bold text-white tracking-widest block uppercase group-hover:text-[#E8264A] transition-colors">
                         {rev.author}
                       </span>
                       <span className="font-accent text-[9px] text-neutral-500 uppercase tracking-widest block">
@@ -508,7 +508,7 @@ export default function ReviewsRedesign() {
                   <p className="text-xs text-neutral-300 font-sans italic line-clamp-3">“{rev.text}”</p>
                   <div className="flex justify-between items-center mt-3 pt-2 border-t border-white/[0.02]">
                     <span className="font-bebas text-sm text-neutral-400 tracking-wider uppercase font-black">{rev.author}</span>
-                    <div className="flex text-[#ff7a00] text-[9px]">
+                    <div className="flex text-[#E8264A] text-[9px]">
                       {[1, 2, 3, 4, 5].map((s) => <i key={s} className="fa-solid fa-star" />)}
                     </div>
                   </div>
@@ -528,7 +528,7 @@ export default function ReviewsRedesign() {
                   <p className="text-xs text-neutral-300 font-sans italic line-clamp-3">“{rev.text}”</p>
                   <div className="flex justify-between items-center mt-3 pt-2 border-t border-white/[0.02]">
                     <span className="font-bebas text-sm text-neutral-400 tracking-wider uppercase font-black">{rev.author}</span>
-                    <div className="flex text-[#ff7a00] text-[9px]">
+                    <div className="flex text-[#E8264A] text-[9px]">
                       {[1, 2, 3, 4, 5].map((s) => <i key={s} className="fa-solid fa-star" />)}
                     </div>
                   </div>
@@ -545,7 +545,7 @@ export default function ReviewsRedesign() {
               key={index} 
               className="trust-badge-item flex flex-col items-center gap-2 p-4 bg-neutral-900/20 rounded-xl hover:bg-neutral-900/40 transition-all duration-300"
             >
-              <div className="w-10 h-10 rounded-full bg-[#ff7a00]/10 border border-[#ff7a00]/25 flex items-center justify-center text-[#ff7a00]">
+              <div className="w-10 h-10 rounded-full bg-[#1E6FD9]/10 border border-[#1E6FD9]/25 flex items-center justify-center text-[#1E6FD9]">
                 <i className={`fa-solid ${badge.icon} text-lg`} />
               </div>
               <span className="text-xs font-accent text-neutral-300 font-bold tracking-wider uppercase mt-1">
@@ -566,13 +566,13 @@ export default function ReviewsRedesign() {
               animate={{ y: 0, opacity: 1 }}
               exit={{ y: -50, opacity: 0 }}
               transition={{ type: "spring", damping: 15 }}
-              className="bg-neutral-900/90 backdrop-blur-3xl border border-[#ff7a00]/30 shadow-[0_4px_30px_rgba(255,122,0,0.25)] p-4 rounded-xl flex items-start gap-3 pointer-events-auto"
+              className="bg-neutral-900/90 backdrop-blur-3xl border border-[#E8264A]/30 shadow-[0_4px_30px_rgba(232,38,74,0.25)] p-4 rounded-xl flex items-start gap-3 pointer-events-auto"
             >
-              <div className="w-8 h-8 rounded-full bg-[#ff7a00]/20 flex items-center justify-center text-xs text-[#ff7a00]">
+              <div className="w-8 h-8 rounded-full bg-[#E8264A]/20 flex items-center justify-center text-xs text-[#E8264A]">
                 <i className="fa-solid fa-award" />
               </div>
               <div>
-                <div className="flex gap-0.5 text-orange-400 mb-1">
+                <div className="flex gap-0.5 text-[#E8264A] mb-1">
                   {[1, 2, 3, 4, 5].map((s) => <i key={s} className="fa-solid fa-star text-[8px]" />)}
                 </div>
                 <p className="text-[10px] font-accent text-white uppercase font-black leading-tight tracking-wider">

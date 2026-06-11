@@ -1,22 +1,57 @@
 @import "tailwindcss";
 
+:root {
+  /* Primary Brand */
+  --red:        #E8264A;   /* Hot Red — primary CTA, accents, fire energy */
+  --blue:       #1E6FD9;   /* Electric Blue — secondary CTA, cool contrast */
+  --purple:     #7B35C1;   /* Violet Purple — gradient tail, depth */
+
+  /* Backgrounds */
+  --black:      #0C0C0C;   /* Rich Black — primary background */
+  --navy:       #1A1D2E;   /* Dark Navy — section alternator, card bg */
+  --charcoal:   #12141F;   /* Deep Charcoal — hero overlay */
+
+  /* Neutrals */
+  --silver:     #B0B8C8;   /* Steel Silver — body text, icons */
+  --white:      #FFFFFF;   /* Pure White — headings, key text */
+  --muted:      #6B7280;   /* Muted Gray — placeholder, sub-labels */
+
+  /* Gradients */
+  --grad-brand:   linear-gradient(135deg, #E8264A 0%, #1E6FD9 100%);
+  --grad-shield:  linear-gradient(160deg, #E8264A 0%, #1E6FD9 55%, #7B35C1 100%);
+  --grad-dark:    linear-gradient(180deg, #0C0C0C 0%, #1A1D2E 100%);
+  --grad-glow-r:  radial-gradient(circle at 20% 50%, rgba(232,38,74,0.15) 0%, transparent 60%);
+  --grad-glow-b:  radial-gradient(circle at 80% 50%, rgba(30,111,217,0.15) 0%, transparent 60%);
+}
+
 @theme {
   --font-bebas: "Bebas Neue", sans-serif;
   --font-sans: "Inter", sans-serif;
   --font-accent: "Rajdhani", sans-serif;
 
-  --color-gold: #F97316;
-  --color-gold-light: #FB923C;
-  --color-gold-glow: rgba(249, 115, 22, 0.15);
-  --color-dark-card: #111111;
-  --color-dark-mid: #1A1A1A;
-  --color-dark-bg: #0A0A0A;
+  --color-gold: #E8264A;
+  --color-gold-light: #1E6FD9;
+  --color-gold-glow: rgba(232, 38, 74, 0.15);
+  
+  --color-brand-red: #E8264A;
+  --color-brand-blue: #1E6FD9;
+  --color-brand-purple: #7B35C1;
+  --color-brand-black: #0C0C0C;
+  --color-brand-navy: #1A1D2E;
+  --color-brand-charcoal: #12141F;
+  --color-brand-silver: #B0B8C8;
+  --color-brand-white: #FFFFFF;
+  --color-brand-muted: #6B7280;
+
+  --color-dark-card: #1A1D2E;
+  --color-dark-mid: #12141F;
+  --color-dark-bg: #0C0C0C;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #0A0A0A;
+    background-color: #0C0C0C;
     color: #FFFFFF;
     font-family: var(--font-sans);
   }
@@ -26,14 +61,14 @@
     width: 6px;
   }
   ::-webkit-scrollbar-track {
-    background: #0A0A0A;
+    background: #0C0C0C;
   }
   ::-webkit-scrollbar-thumb {
-    background: #F97316;
+    background: #E8264A;
     border-radius: 3px;
   }
   ::-webkit-scrollbar-thumb:hover {
-    background: #FB923C;
+    background: #1E6FD9;
   }
 }
 
@@ -44,13 +79,13 @@
   backdrop-filter: blur(10px);
 }
 
-/* Diagonal Orange Slash separator */
+/* Diagonal Brand Slash separator */
 .gold-slash-divider {
   position: relative;
   width: 100%;
   height: 24px;
   overflow: hidden;
-  background: #0A0A0A;
+  background: #0C0C0C;
   z-index: 20;
 }
 
@@ -61,9 +96,9 @@
   left: -10%;
   width: 120%;
   height: 3px;
-  background: linear-gradient(90deg, rgba(249, 115, 22, 0.1) 0%, #F97316 50%, rgba(249, 115, 22, 0.1) 100%);
+  background: linear-gradient(90deg, rgba(232, 38, 74, 0.1) 0%, #E8264A 40%, #1E6FD9 60%, rgba(30, 111, 217, 0.1) 100%);
   transform: translateY(-50%) rotate(-3deg);
-  box-shadow: 0 0 10px rgba(249, 115, 22, 0.6);
+  box-shadow: 0 0 10px rgba(232, 38, 74, 0.6);
 }
 
 /* Animations and Keyframes */
@@ -111,7 +146,7 @@
 .floating-particle {
   position: absolute;
   border-radius: 50%;
-  background: #F97316;
+  background: #E8264A;
   animation: float-particles var(--dur, 8s) ease-in-out infinite;
   animation-delay: var(--delay, 0s);
   pointer-events: none;
@@ -149,7 +184,7 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
 
 div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1):hover > img:nth-of-type(1) {
   transform: scale(1.12) rotate(2deg) translateY(-2px);
-  filter: drop-shadow(0 8px 24px rgba(249, 115, 22, 0.6)) brightness(1.08);
+  filter: drop-shadow(0 8px 24px rgba(232, 38, 74, 0.6)) brightness(1.08);
 }
 
 @keyframes logo-float {
@@ -179,10 +214,10 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
   }
 }
 
-/* Expanding Golden Shockwave Ring Animation */
+/* Expanding Brand Shockwave Ring Animation */
 .gold-shockwave-ring {
   position: absolute;
-  border: 4px solid #F97316; /* Theme gold color code */
+  border: 4px solid #E8264A; /* Brand Red */
   border-radius: 50%;
   pointer-events: none;
   z-index: 9999;
@@ -195,14 +230,14 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
     width: 10px;
     height: 10px;
     opacity: 1;
-    box-shadow: 0 0 15px rgba(249, 115, 22, 1), inset 0 0 10px rgba(249, 115, 22, 0.8);
+    box-shadow: 0 0 15px rgba(232, 38, 74, 1), inset 0 0 10px rgba(30, 111, 217, 0.8);
   }
   100% {
     width: 160px;
     height: 160px;
     opacity: 0;
     border-width: 1px;
-    box-shadow: 0 0 35px rgba(249, 115, 22, 0), inset 0 0 20px rgba(249, 115, 22, 0);
+    box-shadow: 0 0 35px rgba(123, 53, 193, 0), inset 0 0 20px rgba(123, 53, 193, 0);
   }
 }
 
@@ -231,23 +266,23 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
 
 /* Redesigned Personal Trainers Section Styles */
 
-/* 1. Repeating 1px diagonal gold lines texture at 5% opacity on black #0A0A0A background */
+/* 1. Repeating 1px diagonal lines texture at 3% opacity on black #0C0C0C background */
 .trainers-diagonal-pat {
-  background-color: #0A0A0A;
+  background-color: #0C0C0C;
   background-image: repeating-linear-gradient(
     45deg,
-    rgba(201, 168, 76, 0.05),
-    rgba(201, 168, 76, 0.05) 1px,
+    rgba(232, 38, 74, 0.03),
+    rgba(232, 38, 74, 0.03) 1px,
     transparent 1px,
     transparent 14px
   );
 }
 
-/* 2. Rotating Gold Gradient Border on Trainer Cards */
+/* 2. Rotating Brand Gradient Border on Trainer Cards */
 .trainer-card-custom {
   position: relative;
   width: 280px;
-  background: #111111;
+  background: #1A1D2E;
   border-radius: 16px;
   overflow: hidden;
   transition: all 0.45s cubic-bezier(0.25, 1, 0.5, 1);
@@ -261,10 +296,10 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
   left: -50%;
   width: 200%;
   height: 200%;
-  background: conic-gradient(from 0deg, #111111 20%, #C9A84C 45%, #F97316 55%, #111111 80%);
+  background: conic-gradient(from 0deg, #1A1D2E 20%, #1E6FD9 45%, #E8264A 55%, #7B35C1 70%, #1A1D2E 90%);
   z-index: 0;
   transition: opacity 0.4s ease;
-  opacity: 0.12; /* Subtle standby gold outline */
+  opacity: 0.12; /* Subtle standby outline */
 }
 
 .trainer-card-custom:hover::before {
@@ -275,7 +310,7 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
 /* Card inner mask to leave exactly a 2px rotating border */
 .trainer-card-inner {
   position: relative;
-  background: #111111;
+  background: #1A1D2E;
   border-radius: 14px;
   margin: 2px;
   z-index: 5;
@@ -283,7 +318,7 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
 }
 
 .trainer-card-custom:hover .trainer-card-inner {
-  background: #0E0E0E;
+  background: #12141F;
 }
 
 @keyframes rotate-border-gradient {
@@ -295,15 +330,15 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
   }
 }
 
-/* Card lift and gold shadow glow */
+/* Card lift and red shadow glow */
 .trainer-card-custom:hover {
   transform: translateY(-12px);
-  box-shadow: 0 20px 60px rgba(201, 168, 76, 0.22);
+  box-shadow: 0 20px 60px rgba(232, 38, 74, 0.22);
 }
 
 /* 3. Slow Rotational Dashed Ring (always rotates) */
 .dashed-ring-rotating {
-  border: 2px dashed rgba(201, 168, 76, 0.35);
+  border: 2px dashed rgba(30, 111, 217, 0.35);
   border-radius: 50%;
   width: 176px;
   height: 176px;
@@ -313,7 +348,7 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
 }
 
 .trainer-card-custom:hover .dashed-ring-rotating {
-  border-color: #C9A84C;
+  border-color: #1E6FD9;
 }
 
 @keyframes rotate-dashed-ring {
@@ -347,7 +382,7 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
   width: 100%;
   height: 100%;
   border-radius: 50%;
-  border: 3px solid #C9A84C;
+  border: 3px solid #E8264A;
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
 }
@@ -360,7 +395,7 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
 }
 
 .trainer-circle-back {
-  background: #C9A84C;
+  background: #E8264A;
   z-index: 10;
   transform: rotateY(180deg);
   backface-visibility: hidden;
@@ -373,8 +408,8 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
   max-height: 0;
   opacity: 0;
   overflow: hidden;
-  background: rgba(201, 168, 76, 0.12);
-  border-top: 1px solid rgba(201, 168, 76, 0.15);
+  background: rgba(30, 111, 217, 0.12);
+  border-top: 1px solid rgba(30, 111, 217, 0.15);
   margin-left: -24px;
   margin-right: -24px;
   margin-bottom: -24px;
@@ -424,15 +459,15 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
 
 .stats-premium-card:hover {
   transform: translateY(-10px) scale(1.03) !important;
-  box-shadow: 0 20px 40px rgba(255, 122, 0, 0.22);
-  border-color: rgba(255, 122, 0, 0.3) !important;
+  box-shadow: 0 20px 40px rgba(232, 38, 74, 0.22);
+  border-color: rgba(232, 38, 74, 0.3) !important;
 }
 
-/* Glow reveal effect * /
+/* Glow reveal effect */
 .stats-radial-glow {
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at center, rgba(255, 122, 0, 0.08) 0%, transparent 70%);
+  background: radial-gradient(circle at center, rgba(232, 38, 74, 0.08) 0%, transparent 70%);
   opacity: 0;
   transition: opacity 0.4s ease;
   z-index: 0;
@@ -449,7 +484,7 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
   left: 0;
   width: 0;
   height: 2.5px;
-  background: linear-gradient(90deg, #FF7A00, #F59E0B);
+  background: linear-gradient(90deg, #E8264A, #1E6FD9);
   transition: width 0.45s cubic-bezier(0.16, 1, 0.3, 1);
   z-index: 10;
 }
@@ -480,10 +515,10 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
 /* Floating particles */
 .stats-glass-particle {
   position: absolute;
-  background: rgba(255, 122, 0, 0.2);
+  background: rgba(232, 38, 74, 0.2);
   border-radius: 50%;
   pointer-events: none;
-  box-shadow: 0 0 8px rgba(255, 122, 0, 0.3);
+  box-shadow: 0 0 8px rgba(232, 38, 74, 0.3);
   animation: statsParticleFloat var(--dur) linear infinite;
   animation-delay: var(--delay);
 }
@@ -507,9 +542,9 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
 
 /* Highlights pulse keyframe */
 @keyframes statsTextPulseAnim {
-  0% { transform: scale(1); filter: brightness(1) drop-shadow(0 0 0px rgba(255,122,0,0)); }
-  50% { transform: scale(1.07); filter: brightness(1.2) drop-shadow(0 0 10px rgba(255, 122, 0, 0.5)); }
-  100% { transform: scale(1); filter: brightness(1) drop-shadow(0 0 0px rgba(255,122,0,0)); }
+  0% { transform: scale(1); filter: brightness(1) drop-shadow(0 0 0px rgba(232,38,74,0)); }
+  50% { transform: scale(1.07); filter: brightness(1.2) drop-shadow(0 0 10px rgba(232, 38, 74, 0.5)); }
+  100% { transform: scale(1); filter: brightness(1) drop-shadow(0 0 0px rgba(232,38,74,0)); }
 }
 
 .stats-text-pulse {
@@ -560,16 +595,16 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
 }
 
 .facilities-luxury-card:hover {
-  border-color: rgba(255, 122, 0, 0.35) !important;
-  background-color: rgba(14, 14, 14, 0.75) !important;
-  box-shadow: 0 20px 60px rgba(255, 122, 0, 0.22) !important;
+  border-color: rgba(232, 38, 74, 0.35) !important;
+  background-color: rgba(18, 20, 31, 0.75) !important;
+  box-shadow: 0 20px 60px rgba(232, 38, 74, 0.22) !important;
 }
 
 /* Mouse cursor glow following effect */
 .facilities-cursor-glow {
   background: radial-gradient(
     320px circle at var(--mouse-x, 0px) var(--mouse-y, 0px),
-    rgba(255, 122, 0, 0.14) 0%,
+    rgba(232, 38, 74, 0.14) 0%,
     transparent 75%
   );
 }
@@ -598,12 +633,12 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
 @keyframes iconGlowRingAnim {
   0% {
     transform: scale(1);
-    border-color: rgba(255, 122, 0, 0.4);
+    border-color: rgba(232, 38, 74, 0.4);
     opacity: 1;
   }
   100% {
     transform: scale(1.45);
-    border-color: rgba(255, 122, 0, 0);
+    border-color: rgba(232, 38, 74, 0);
     opacity: 0;
   }
 }
@@ -653,7 +688,7 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
 .pricing-spotlight-glow {
   background: radial-gradient(
     250px circle at var(--m-x, 0px) var(--m-y, 0px),
-    rgba(255, 122, 0, 0.12) 0%,
+    rgba(232, 38, 74, 0.12) 0%,
     transparent 75%
   );
   opacity: 0;
@@ -667,27 +702,27 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
 /* Hovers */
 .basic-card:hover, .elite-card:hover {
   transform: translateY(-12px) scale(1.02) !important;
-  border-color: rgba(255, 122, 0, 0.3) !important;
-  box-shadow: 0 20px 60px rgba(255, 122, 0, 0.12) !important;
+  border-color: rgba(232, 38, 74, 0.3) !important;
+  box-shadow: 0 20px 60px rgba(232, 38, 74, 0.12) !important;
 }
 
 .premium-hero-card {
-  box-shadow: 0 0 25px rgba(255, 122, 0, 0.1), 0 0 50px rgba(255, 122, 0, 0.05);
+  box-shadow: 0 0 25px rgba(232, 38, 74, 0.1), 0 0 50px rgba(30, 111, 217, 0.05);
   animation: premiumBreath 4s ease-in-out infinite alternate;
 }
 
 .premium-hero-card:hover {
   transform: translateY(-18px) scale(1.04) !important;
-  border-color: rgba(255, 122, 0, 0.8) !important;
-  box-shadow: 0 30px 70px rgba(255, 122, 0, 0.28) !important;
+  border-color: rgba(232, 38, 74, 0.8) !important;
+  box-shadow: 0 30px 70px rgba(232, 38, 74, 0.28) !important;
 }
 
 @keyframes premiumBreath {
   0% {
-    box-shadow: 0 0 20px rgba(255, 122, 0, 0.15), 0 0 40px rgba(255, 122, 0, 0.05);
+    box-shadow: 0 0 20px rgba(232, 38, 74, 0.15), 0 0 40px rgba(30, 111, 217, 0.05);
   }
   100% {
-    box-shadow: 0 0 35px rgba(255, 122, 0, 0.3), 0 0 65px rgba(255, 122, 0, 0.15);
+    box-shadow: 0 0 35px rgba(232, 38, 74, 0.3), 0 0 65px rgba(30, 111, 217, 0.15);
   }
 }
 
@@ -718,7 +753,7 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
     to right,
     transparent,
     rgba(255, 255, 255, 0.08) 25%,
-    rgba(255, 122, 0, 0.18) 50%,
+    rgba(232, 38, 74, 0.18) 50%,
     rgba(255, 255, 255, 0.08) 75%,
     transparent
   );
@@ -761,16 +796,16 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
   width: 20px;
   height: 20px;
   border-radius: 9999px;
-  background: rgba(255, 122, 0, 0.1);
-  border: 1px solid rgba(255, 122, 0, 0.25);
+  background: rgba(232, 38, 74, 0.1);
+  border: 1px solid rgba(232, 38, 74, 0.25);
   flex-shrink: 0;
-  color: #ff7a00;
+  color: #E8264A;
   transition: all 0.3s ease;
 }
 
 .pricing-luxury-card:hover .pricing-check-bullet {
   transform: scale(1.1);
-  box-shadow: 0 0 8px rgba(255, 122, 0, 0.3);
+  box-shadow: 0 0 8px rgba(232, 38, 74, 0.3);
 }
 
 .pricing-luxury-card:hover .pricing-check-bullet i {
@@ -829,22 +864,22 @@ div#root:nth-of-type(1) > div#home:nth-of-type(1) > header:nth-of-type(1) > div:
 
 @keyframes nav-join-btn-pulse {
   0%, 100% {
-    box-shadow: 0 0 8px 2px rgba(249, 115, 22, 0.5);
+    box-shadow: 0 0 8px 2px rgba(232, 38, 74, 0.5);
     transform: scale(1);
   }
   50% {
-    box-shadow: 0 0 20px 6px rgba(249, 115, 22, 0.9);
+    box-shadow: 0 0 20px 6px rgba(232, 38, 74, 0.9);
     transform: scale(1.04);
   }
 }
 
 @keyframes nav-join-btn-pulse-hover {
   0%, 100% {
-    box-shadow: 0 0 12px 4px rgba(249, 115, 22, 0.7);
+    box-shadow: 0 0 12px 4px rgba(232, 38, 74, 0.7);
     transform: scale(1.05);
   }
   50% {
-    box-shadow: 0 0 26px 8px rgba(249, 115, 22, 1);
+    box-shadow: 0 0 26px 8px rgba(232, 38, 74, 1);
     transform: scale(1.10);
   }
 }

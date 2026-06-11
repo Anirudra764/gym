@@ -209,8 +209,8 @@ export default function GalleryRedesign({ openBookingModal }: GalleryRedesignPro
       gsap.timeline()
         .to(randomCard, {
           scale: 1.018,
-          borderColor: "#ff7a00",
-          boxShadow: "0 0 20px rgba(255,122,0,0.25)",
+          borderColor: "#E8264A",
+          boxShadow: "0 0 20px rgba(232,38,74,0.25)",
           duration: 0.4,
           yoyo: true,
           repeat: 1,
@@ -237,17 +237,17 @@ export default function GalleryRedesign({ openBookingModal }: GalleryRedesignPro
       className="py-28 bg-[#050505] relative overflow-hidden"
     >
       {/* Background slow mesh and subtle grid patterns */}
-      <div className="absolute inset-0 opacity-10 pointer-events-none bg-[linear-gradient(to_right,rgba(255,122,0,0.03)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,122,0,0.03)_1px,transparent_1px)] bg-[size:50px_50px]" />
-      <div className="absolute top-1/2 left-1/4 w-[80vw] h-[600px] rounded-full bg-gradient-radial from-[#ff7a00]/2 via-transparent to-transparent blur-[140px] pointer-events-none" />
+      <div className="absolute inset-0 opacity-10 pointer-events-none bg-[linear-gradient(to_right,rgba(232,38,74,0.03)_1px,transparent_1px),linear-gradient(to_bottom,rgba(232,38,74,0.03)_1px,transparent_1px)] bg-[size:50px_50px]" />
+      <div className="absolute top-1/2 left-1/4 w-[80vw] h-[600px] rounded-full bg-gradient-radial from-[#E8264A]/2 via-transparent to-transparent blur-[140px] pointer-events-none" />
 
-      {/* Floating Orange Light diagonal sweep tracker */}
-      <div className="light-sweep-tracker absolute w-96 h-96 rounded-full bg-[#ff7a00]/10 blur-[130px] pointer-events-none z-0" />
+      {/* Floating Red/Blue Light diagonal sweep tracker */}
+      <div className="light-sweep-tracker absolute w-96 h-96 rounded-full bg-[#E8264A]/10 blur-[130px] pointer-events-none z-0" />
 
       <div className="max-w-7xl mx-auto px-4 md:px-6 relative z-10">
         
         {/* Cinematic Header Block */}
         <div className="text-center max-w-3xl mx-auto mb-14">
-          <span className="font-accent text-xs font-bold text-[#ff7a00] tracking-widest uppercase block mb-3 animate-pulse">
+          <span className="font-accent text-xs font-bold text-[#E8264A] tracking-widest uppercase block mb-3 animate-pulse">
             THE INTENSITY DISTRICT
           </span>
           <h2 
@@ -260,7 +260,7 @@ export default function GalleryRedesign({ openBookingModal }: GalleryRedesignPro
           <div className="flex justify-center mt-5">
             <div 
               ref={dividerLabelRef}
-              className="w-20 h-[2px] bg-gradient-to-r from-transparent via-[#ff7a00] to-transparent origin-center"
+              className="w-20 h-[2px] bg-gradient-to-r from-transparent via-[#E8264A] to-transparent origin-center"
             />
           </div>
           <p 
@@ -288,7 +288,7 @@ export default function GalleryRedesign({ openBookingModal }: GalleryRedesignPro
                   {isActive && (
                     <motion.div
                       layoutId="activeGalleryTabGlider"
-                      className="absolute inset-0 bg-[#ff7a00] rounded-xl shadow-[0_4px_15px_rgba(255,122,0,0.3)] z-0"
+                      className="absolute inset-0 bg-gradient-to-r from-[#E8264A] to-[#1E6FD9] rounded-xl shadow-[0_4px_15px_rgba(232,38,74,0.3)] z-0"
                       transition={{ type: "spring", stiffness: 380, damping: 28 }}
                     />
                   )}
@@ -313,12 +313,12 @@ export default function GalleryRedesign({ openBookingModal }: GalleryRedesignPro
                 key={`${item.title}-${idx}`}
                 onClick={() => setSelectedItem(item)}
                 onMouseMove={(e) => handleSpotlightMove(e, e.currentTarget as HTMLDivElement)}
-                className={`gallery-animated-card group relative break-inside-avoid w-full rounded-2xl overflow-hidden bg-neutral-900/30 backdrop-blur-md border border-white/[0.03] shadow-lg cursor-pointer transition-all duration-500 hover:translate-y-[-10px] hover:border-[#ff7a00]/30 ${yOffsetClass}`}
+                className={`gallery-animated-card group relative break-inside-avoid w-full rounded-2xl overflow-hidden bg-neutral-900/30 backdrop-blur-md border border-white/[0.03] shadow-lg cursor-pointer transition-all duration-500 hover:translate-y-[-10px] hover:border-[#E8264A]/30 ${yOffsetClass}`}
               >
                 {/* Spotlight background gradient element */}
                 <div className="absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10"
                   style={{
-                    background: `radial-gradient(180px circle at var(--g-x, 0px) var(--g-y, 0px), rgba(255,122,0,0.12) 0%, transparent 80%)`
+                    background: `radial-gradient(180px circle at var(--g-x, 0px) var(--g-y, 0px), rgba(30,111,217,0.12) 0%, transparent 80%)`
                   }}
                 />
 
@@ -342,14 +342,14 @@ export default function GalleryRedesign({ openBookingModal }: GalleryRedesignPro
                   <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-transparent pointer-events-none z-1" />
 
                   {/* Floating Category Indicator badge */}
-                  <span className="absolute top-4 right-4 bg-[#0a0a0at] backdrop-blur-md border border-white/[0.08] text-white/90 group-hover:text-white group-hover:border-[#ff7a00]/50 font-accent text-[8px] font-black py-1 px-3.5 rounded-full uppercase tracking-widest z-10 shadow-sm transition-colors duration-300">
+                  <span className="absolute top-4 right-4 bg-[#0a0a0a]/80 backdrop-blur-md border border-white/[0.08] text-white/90 group-hover:text-white group-hover:border-[#E8264A]/50 font-accent text-[8px] font-black py-1 px-3.5 rounded-full uppercase tracking-widest z-10 shadow-sm transition-colors duration-300">
                     {item.category}
                   </span>
 
                   {/* Interactive card content */}
                   <div className="text-center z-10 flex flex-col items-center">
                     {/* Hover scalable/rotates center design icon */}
-                    <div className="w-12 h-12 rounded-full bg-neutral-950/85 border border-white/[0.08] group-hover:border-[#ff7a00]/40 flex items-center justify-center text-[#ff7a00] text-sm mb-4 transition-all duration-300 shadow-xl group-hover:scale-115 group-hover:rotate-[6deg] group-hover:bg-[#ff7a00]/10">
+                    <div className="w-12 h-12 rounded-full bg-neutral-950/85 border border-white/[0.08] group-hover:border-[#E8264A]/40 flex items-center justify-center text-[#E8264A] text-sm mb-4 transition-all duration-300 shadow-xl group-hover:scale-115 group-hover:rotate-[6deg] group-hover:bg-[#E8264A]/10">
                       {item.category === "equipment" ? (
                         <i className="fa-solid fa-dumbbell" />
                       ) : item.category === "classes" ? (
@@ -371,7 +371,7 @@ export default function GalleryRedesign({ openBookingModal }: GalleryRedesignPro
 
                   {/* Sleek cover reveal block on hover */}
                   <div className="absolute inset-0 bg-gradient-to-t from-neutral-950/98 via-neutral-950/90 to-transparent py-8 px-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end items-start text-left z-20">
-                    <span className="font-accent text-[8px] text-[#ff7a00] font-black tracking-widest uppercase mb-1">{item.category} District</span>
+                    <span className="font-accent text-[8px] text-[#E8264A] font-black tracking-widest uppercase mb-1">{item.category} District</span>
                     <h4 className="font-bebas text-2xl text-white tracking-wide leading-tight mb-2 uppercase">{item.title}</h4>
                     <p className="text-neutral-300 text-xs font-sans leading-relaxed mb-4 line-clamp-3">
                       {item.description}
@@ -381,7 +381,7 @@ export default function GalleryRedesign({ openBookingModal }: GalleryRedesignPro
                         e.stopPropagation();
                         openBookingModal();
                       }}
-                      className="font-accent text-[9px] bg-gradient-to-r from-orange-600 to-amber-500 text-white px-5 py-2.5 rounded-lg font-black uppercase tracking-widest transition-all duration-200 shadow-md hover:brightness-110 cursor-pointer"
+                      className="font-accent text-[9px] bg-gradient-to-r from-[#E8264A] to-[#1E6FD9] text-white px-5 py-2.5 rounded-lg font-black uppercase tracking-widest transition-all duration-200 shadow-md hover:brightness-110 cursor-pointer"
                     >
                       REGISTER ZONE ACCESS
                     </button>
@@ -410,13 +410,13 @@ export default function GalleryRedesign({ openBookingModal }: GalleryRedesignPro
               animate={{ scale: 1, y: 0 }}
               exit={{ scale: 0.9, y: 30 }}
               transition={{ type: "spring", damping: 25, stiffness: 180 }}
-              className="relative w-full max-w-3xl bg-[#0a0a0a] border border-white/[0.04] rounded-3xl overflow-hidden shadow-[0_0_100px_rgba(255,122,0,0.15)] origin-center"
+              className="relative w-full max-w-3xl bg-[#0a0a0a] border border-white/[0.04] rounded-3xl overflow-hidden shadow-[0_0_100px_rgba(232,38,74,0.15)] origin-center"
               onClick={(e) => e.stopPropagation()}
             >
               {/* Close Button element */}
               <button 
                 onClick={() => setSelectedItem(null)}
-                className="absolute top-5 right-5 w-10 h-10 rounded-full bg-neutral-900 border border-white/5 flex items-center justify-center text-white hover:text-[#ff7a00] transition-colors z-50 cursor-pointer"
+                className="absolute top-5 right-5 w-10 h-10 rounded-full bg-neutral-900 border border-white/5 flex items-center justify-center text-white hover:text-[#E8264A] transition-colors z-50 cursor-pointer"
               >
                 <i className="fa-solid fa-xmark text-sm" />
               </button>
@@ -437,7 +437,7 @@ export default function GalleryRedesign({ openBookingModal }: GalleryRedesignPro
                 <div className="md:col-span-5 p-8 flex flex-col justify-between items-start bg-neutral-950">
                   <div className="w-full">
                     {/* Tag label */}
-                    <span className="inline-block bg-[#ff7a00]/10 text-[#ff7a00] border border-[#ff7a00]/25 font-accent text-[9px] font-black py-1 px-3 rounded-full uppercase tracking-widest mb-6">
+                    <span className="inline-block bg-[#E8264A]/10 text-[#E8264A] border border-[#E8264A]/25 font-accent text-[9px] font-black py-1 px-3 rounded-full uppercase tracking-widest mb-6">
                       {selectedItem.category} Zone
                     </span>
 
@@ -471,7 +471,7 @@ export default function GalleryRedesign({ openBookingModal }: GalleryRedesignPro
                       setSelectedItem(null);
                       openBookingModal();
                     }}
-                    className="w-full md:w-auto px-7 py-3.5 bg-gradient-to-r from-orange-600 to-amber-500 hover:brightness-110 text-white font-accent font-black tracking-widest text-xs transition-all uppercase rounded-xl shadow-lg cursor-pointer flex items-center justify-center gap-2"
+                    className="w-full md:w-auto px-7 py-3.5 bg-gradient-to-r from-[#E8264A] to-[#1E6FD9] hover:brightness-110 text-white font-accent font-black tracking-widest text-xs transition-all uppercase rounded-xl shadow-lg cursor-pointer flex items-center justify-center gap-2"
                   >
                     BOOK AN HOUR PASSPORT ➔
                   </motion.button>

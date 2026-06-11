@@ -27,7 +27,7 @@ export default function GymImpactEffect() {
           const hasKeyword = keywords.some(kw => text.includes(kw));
           
           const classString = currentEl.className ? String(currentEl.className).toUpperCase() : "";
-          const hasCtaClass = classString.includes("CTA") || classString.includes("PRIMARY") || classString.includes("GOLD") || classString.includes("ORANGE");
+          const hasCtaClass = classString.includes("CTA") || classString.includes("PRIMARY") || classString.includes("GOLD") || classString.includes("ORANGE") || classString.includes("RED") || classString.includes("BLUE");
           
           if (hasKeyword || hasCtaClass) {
             return true;

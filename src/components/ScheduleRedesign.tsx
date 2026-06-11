@@ -181,14 +181,14 @@ export default function ScheduleRedesign({ openBookingModal }: ScheduleRedesignP
         }}
       />
 
-      {/* Gentle ambient glow of dark orange mesh in the background */}
-      <div className="absolute -top-1/4 left-1/2 -translate-x-1/2 w-[70vw] h-[400px] rounded-full bg-[#ff7a00]/3 blur-[120px] pointer-events-none z-0" />
+      {/* Gentle ambient glow of brand red mesh in the background */}
+      <div className="absolute -top-1/4 left-1/2 -translate-x-1/2 w-[70vw] h-[400px] rounded-full bg-[#E8264A]/3 blur-[120px] pointer-events-none z-0" />
 
       <div className="max-w-7xl mx-auto px-4 md:px-6 relative z-10">
         
         {/* Header container */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="font-accent text-xs font-bold text-[#ff7a00] tracking-widest uppercase block mb-3 opacity-90">
+          <span className="font-accent text-xs font-bold text-[#E8264A] tracking-widest uppercase block mb-3 opacity-90">
             GROUP FITNESS & STRENGTH
           </span>
           <h2 
@@ -201,7 +201,7 @@ export default function ScheduleRedesign({ openBookingModal }: ScheduleRedesignP
           <div className="flex justify-center mt-4">
             <div 
               ref={accentLineRef}
-              className="w-24 h-[2px] bg-gradient-to-r from-transparent via-[#ff7a00] to-transparent origin-center"
+              className="w-24 h-[2px] bg-gradient-to-r from-transparent via-[#E8264A] to-transparent origin-center"
             />
           </div>
           <p className="mt-5 text-neutral-400 font-sans text-sm sm:text-base max-w-lg mx-auto">
@@ -230,7 +230,7 @@ export default function ScheduleRedesign({ openBookingModal }: ScheduleRedesignP
                   {isActive && (
                     <motion.div
                       layoutId="activeScheduleDayTab"
-                      className="absolute inset-0 bg-[#ff7a00] rounded-lg shadow-[0_4px_15px_rgba(255,122,0,0.35)] z-0"
+                      className="absolute inset-0 bg-gradient-to-r from-[#E8264A] to-[#1E6FD9] rounded-lg shadow-[0_4px_15px_rgba(232,38,74,0.35)] z-0"
                       transition={{ type: "spring", stiffness: 380, damping: 30 }}
                     />
                   )}
@@ -250,7 +250,7 @@ export default function ScheduleRedesign({ openBookingModal }: ScheduleRedesignP
               <span className="font-accent text-xs uppercase tracking-widest text-neutral-400 font-black">
                 Class Timings for: <strong className="text-white ml-1">{activeDay}</strong>
               </span>
-              <span className="text-[10px] font-accent text-[#ff7a00] bg-[#ff7a00]/10 px-3 py-1 border border-[#ff7a00]/20 font-black tracking-widest uppercase rounded">
+              <span className="text-[10px] font-accent text-[#1E6FD9] bg-[#1E6FD9]/10 px-3 py-1 border border-[#1E6FD9]/20 font-black tracking-widest uppercase rounded">
                 Oud Metha Standard schedule
               </span>
             </div>
@@ -272,7 +272,7 @@ export default function ScheduleRedesign({ openBookingModal }: ScheduleRedesignP
                       initial={{ opacity: 0, x: -15 }}
                       animate={{ opacity: 1, x: 0 }}
                       transition={{ delay: idx * 0.08, duration: 0.45, ease: "easeOut" }}
-                      className="corporate-schedule-row p-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 hover:bg-white/[0.015] transition-all duration-300 text-neutral-300 relative border-l-[3px] border-transparent hover:border-[#ff7a00] group"
+                      className="corporate-schedule-row p-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 hover:bg-white/[0.015] transition-all duration-300 text-neutral-300 relative border-l-[3px] border-transparent hover:border-[#E8264A] group"
                     >
                       {/* Left Block: Timings, Class, Instructor */}
                       <div className="flex flex-col sm:flex-row sm:items-center gap-y-2 gap-x-12">
@@ -283,9 +283,9 @@ export default function ScheduleRedesign({ openBookingModal }: ScheduleRedesignP
                         
                         {/* Title & Instructor */}
                         <div>
-                          <h4 className="font-sans text-base font-bold text-white tracking-normal uppercase transition-colors duration-200 group-hover:text-amber-500 relative inline-block group/title cursor-pointer">
+                          <h4 className="font-sans text-base font-bold text-white tracking-normal uppercase transition-colors duration-200 group-hover:text-[#1E6FD9] relative inline-block group/title cursor-pointer">
                             {cls.className}
-                            <span className="absolute left-0 bottom-0 w-0 h-[1.5px] bg-[#ff7a00] transition-all duration-300 group-hover/title:w-full" />
+                            <span className="absolute left-0 bottom-0 w-0 h-[1.5px] bg-[#E8264A] transition-all duration-300 group-hover/title:w-full" />
                           </h4>
                           <div className="text-xs text-neutral-500 mt-1 font-accent tracking-wide transition-colors duration-300 group-hover:text-neutral-400">
                             Instructor: <strong className="text-neutral-300 group-hover:text-white transition-colors duration-200">{cls.trainer}</strong>
@@ -307,7 +307,7 @@ export default function ScheduleRedesign({ openBookingModal }: ScheduleRedesignP
                         {/* Booking CTA Button */}
                         <button
                           onClick={openBookingModal}
-                          className="px-5 py-2.5 border border-white/10 hover:border-[#ff7a00] hover:bg-[#ff7a00]/10 text-neutral-300 hover:text-white font-accent font-black text-xs tracking-widest uppercase transition-all duration-300 active:scale-95 rounded-lg whitespace-nowrap shadow-sm cursor-pointer"
+                          className="px-5 py-2.5 border border-white/10 hover:border-[#E8264A] hover:bg-[#E8264A]/10 text-neutral-300 hover:text-white font-accent font-black text-xs tracking-widest uppercase transition-all duration-300 active:scale-95 rounded-lg whitespace-nowrap shadow-sm cursor-pointer"
                         >
                           BOOK SLOT
                         </button>
@@ -325,7 +325,7 @@ export default function ScheduleRedesign({ openBookingModal }: ScheduleRedesignP
           <button
             onClick={openBookingModal}
             id="schedule-register-cta"
-            className="px-8 py-4 bg-transparent border-2 border-[#ff7a00] text-white hover:bg-[#ff7a00] font-accent font-black text-xs tracking-widest uppercase transition-all duration-300 shadow-[0_0_20px_rgba(255,122,0,0.1)] hover:shadow-[0_0_25px_rgba(255,122,0,0.4)] hover:translate-y-[-2px] cursor-pointer rounded-xl"
+            className="px-8 py-4 bg-transparent border-2 border-[#E8264A] text-white hover:bg-[#E8264A] font-accent font-black text-xs tracking-widest uppercase transition-all duration-300 shadow-[0_0_20px_rgba(232,38,74,0.1)] hover:shadow-[0_0_25px_rgba(232,38,74,0.4)] hover:translate-y-[-2px] cursor-pointer rounded-xl"
           >
             BOOK A FREE CLASS TODAY
           </button>

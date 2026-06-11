@@ -467,7 +467,7 @@ export default function App() {
             {/* Brand Text on the Right */}
             <div className="flex flex-col items-start leading-none border-l border-white/10 pl-3">
               <div className="flex items-center gap-1.5">
-                <span className="font-bebas text-3xl xl:text-4xl tracking-wider text-gold leading-none">247</span>
+                <span className="font-bebas text-3xl xl:text-4xl tracking-wider text-[#1E6FD9] leading-none">247</span>
                 <span className="font-bebas text-3xl xl:text-4xl tracking-wider text-white leading-none">GYM</span>
               </div>
               <span className="font-accent text-[9.5px] tracking-[0.26em] text-white/40 font-bold mt-1 uppercase leading-none">
@@ -549,7 +549,7 @@ export default function App() {
       </div>
 
       {/* SECTION 1: HERO CONTAINER */}
-      <section className="relative min-h-screen flex items-center bg-radial from-amber-950/10 via-neutral-950 to-dark-bg overflow-hidden pt-24 lg:pt-20">
+      <section className="relative min-h-screen flex items-center bg-radial from-[#E8264A]/10 via-neutral-950 to-dark-bg overflow-hidden pt-24 lg:pt-20">
         {/* Animated Background Image Sequence */}
         <HeroImageSequence />
         
@@ -672,7 +672,7 @@ export default function App() {
             <div className="absolute inset-0 flex items-center justify-center z-20 pointer-events-none select-none">
               <div className="relative w-44 md:w-56 h-44 md:h-56 flex items-center justify-center p-2 rounded-full transform group-hover:scale-105 transition-transform duration-500">
                 {/* Neon Shield outer circle pulsed glow */}
-                <div className="absolute inset-0 bg-gradient-to-tr from-rose-500 via-indigo-500 to-sky-400 rounded-full opacity-[0.25] blur-xl animate-pulse scale-110" />
+                <div className="absolute inset-0 bg-gradient-to-tr from-[#E8264A] via-[#1E6FD9] to-[#7B35C1] rounded-full opacity-[0.25] blur-xl animate-pulse scale-110" />
                 <div className="absolute inset-4 bg-black rounded-full border border-white/10 shadow-2xl" />
                 
                 <img 
@@ -1061,7 +1061,7 @@ export default function App() {
                       ) : null}
                     </div>
 
-                    <div className="rounded-lg bg-gradient-to-b from-amber-950/60 to-black border-2 border-gold flex flex-col justify-center items-center relative overflow-hidden shadow-lg animate-pulseAndLight">
+                    <div className="rounded-lg bg-gradient-to-b from-[#E8264A]/60 to-black border-2 border-gold flex flex-col justify-center items-center relative overflow-hidden shadow-lg animate-pulseAndLight">
                       {item.imageAfter && (
                         <img src={item.imageAfter} alt="After Transformation" className="absolute inset-0 w-full h-full object-cover" />
                       )}
@@ -1386,7 +1386,7 @@ export default function App() {
                 />
                 <div className="flex flex-col items-start leading-none border-l border-white/10 pl-3">
                   <div className="flex items-center gap-1">
-                    <span className="font-bebas text-4xl tracking-tight text-gold">247</span>
+                    <span className="font-bebas text-4xl tracking-tight text-[#1E6FD9]">247</span>
                     <span className="font-bebas text-4xl tracking-tight text-white">GYM</span>
                   </div>
                   <span className="font-accent text-[11px] tracking-[0.25em] text-neutral-400 font-bold -mt-0.5 leading-none">THE FITNESS DISTRICT</span>

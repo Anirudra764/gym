@@ -314,10 +314,10 @@ export default function MembershipRedesign({ billingCycle, setBillingCycle, open
       id="membership"
     >
       {/* Dynamic Grid Background Overlay */}
-      <div className="pricing-bg-grid absolute inset-0 opacity-10 pointer-events-none select-none z-0 bg-[linear-gradient(to_right,rgba(255,122,0,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,122,0,0.05)_1px,transparent_1px)] bg-[size:40px_40px]" />
+      <div className="pricing-bg-grid absolute inset-0 opacity-10 pointer-events-none select-none z-0 bg-[linear-gradient(to_right,rgba(232,38,74,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(232,38,74,0.05)_1px,transparent_1px)] bg-[size:40px_40px]" />
 
       {/* Luxury Metallic Shine mesh backing */}
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[60vw] h-[60vw] rounded-full bg-gradient-radial from-[#ff7a00]/4 to-transparent blur-[160px] pointer-events-none select-none z-0" />
+      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[60vw] h-[60vw] rounded-full bg-gradient-radial from-[#1E6FD9]/4 to-transparent blur-[160px] pointer-events-none select-none z-0" />
 
       {/* Floating Orange Dust/Stars */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden z-0">
@@ -330,20 +330,20 @@ export default function MembershipRedesign({ billingCycle, setBillingCycle, open
       {/* Energy light orbit orb */}
       <div 
         ref={energyOrbRef} 
-        className="absolute w-24 h-24 rounded-full bg-gradient-radial from-[#ff7a00]/30 via-[#ff7a00]/5 to-transparent blur-2xl pointer-events-none z-10 opacity-0"
+        className="absolute w-24 h-24 rounded-full bg-gradient-radial from-[#E8264A]/30 via-[#1E6FD9]/5 to-transparent blur-2xl pointer-events-none z-10 opacity-0"
       />
 
       <div className="max-w-7xl mx-auto px-4 md:px-6 relative z-10">
         
         {/* Section Heading with high end typography */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="font-accent text-xs font-bold text-[#ff7a00] tracking-widest uppercase block animate-pulse">
+          <span className="font-accent text-xs font-bold text-[#E8264A] tracking-widest uppercase block animate-pulse">
             MEMBERSHIP PLANS
           </span>
           <h2 className="mt-2 font-bebas text-5xl md:text-7xl text-white tracking-wide uppercase">
-            Invest In Your <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-amber-500">Transformation</span>
+            Invest In Your <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#E8264A] to-[#1E6FD9]">Transformation</span>
           </h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-[#ff7a00] to-transparent mx-auto mt-4" />
+          <div className="w-24 h-1 bg-gradient-to-r from-[#E8264A] to-transparent mx-auto mt-4" />
           <p className="mt-5 text-neutral-400 font-sans text-sm sm:text-base max-w-md mx-auto">
             Flexible plans. Zero hidden fees. Built around Oud Metha&#39;s premier active lifestyle standards.
           </p>
@@ -357,7 +357,7 @@ export default function MembershipRedesign({ billingCycle, setBillingCycle, open
               onClick={() => setBillingCycle("monthly")}
               className={`px-7 py-2.5 rounded-full font-accent text-xs uppercase tracking-widest font-black transition-all cursor-pointer ${
                 billingCycle === "monthly" 
-                  ? "bg-[#ff7a00] text-white shadow-[0_0_15px_rgba(255,122,0,0.5)]" 
+                  ? "bg-gradient-to-r from-[#E8264A] to-[#1E6FD9] text-white shadow-[0_0_15px_rgba(232,38,74,0.5)]" 
                   : "text-neutral-400 hover:text-white"
               }`}
             >
@@ -367,7 +367,7 @@ export default function MembershipRedesign({ billingCycle, setBillingCycle, open
               onClick={() => setBillingCycle("yearly")}
               className={`px-7 py-2.5 rounded-full font-accent text-xs uppercase tracking-widest font-black transition-all cursor-pointer ${
                 billingCycle === "yearly" 
-                  ? "bg-[#ff7a00] text-white shadow-[0_0_15px_rgba(255,122,0,0.5)]" 
+                  ? "bg-gradient-to-r from-[#E8264A] to-[#1E6FD9] text-white shadow-[0_0_15px_rgba(232,38,74,0.5)]" 
                   : "text-neutral-400 hover:text-white"
               }`}
             >
@@ -376,7 +376,7 @@ export default function MembershipRedesign({ billingCycle, setBillingCycle, open
             
             <span 
               ref={badgeRef} 
-              className="absolute -top-4 -right-4 bg-gradient-to-r from-[#ff7a00] to-amber-500 text-white text-[9px] font-accent font-black py-1 px-3.5 rounded-full shadow-2xl uppercase tracking-wider z-10"
+              className="absolute -top-4 -right-4 bg-gradient-to-r from-[#E8264A] to-[#1E6FD9] text-white text-[9px] font-accent font-black py-1 px-3.5 rounded-full shadow-2xl uppercase tracking-wider z-10"
             >
               Save 20%
             </span>
@@ -434,7 +434,7 @@ export default function MembershipRedesign({ billingCycle, setBillingCycle, open
 
             <button
               onClick={() => openBookingModal("Basic Plan")}
-              className="mt-10 w-full py-3.5 border border-[#ff7a00]/40 hover:border-[#ff7a00] hover:bg-[#ff7a00]/10 text-white font-accent font-black tracking-widest text-xs transition-all uppercase cursor-pointer rounded-xl"
+              className="mt-10 w-full py-3.5 border border-[#E8264A]/40 hover:border-[#E8264A] hover:bg-[#E8264A]/10 text-white font-accent font-black tracking-widest text-xs transition-all uppercase cursor-pointer rounded-xl"
             >
               GET STARTED
             </button>
@@ -445,28 +445,28 @@ export default function MembershipRedesign({ billingCycle, setBillingCycle, open
             ref={premiumCardRef}
             onMouseMove={(e) => handleMouseMove(e, premiumCardRef, 8)}
             onMouseLeave={() => handleMouseLeave(premiumCardRef)}
-            className="pricing-luxury-card premium-hero-card group relative p-8 md:p-10 flex flex-col justify-between rounded-2xl bg-neutral-900/40 backdrop-blur-2xl border-2 border-[#ff7a00]/60 overflow-hidden transition-all duration-300"
+            className="pricing-luxury-card premium-hero-card group relative p-8 md:p-10 flex flex-col justify-between rounded-2xl bg-neutral-900/40 backdrop-blur-2xl border-2 border-[#E8264A]/60 overflow-hidden transition-all duration-300"
           >
-            {/* Animated neon orange border drawing container */}
+            {/* Animated neon red border drawing container */}
             <div className="premium-border-glow-contour absolute inset-0 rounded-2xl pointer-events-none" />
 
             <div className="pricing-spotlight-glow pointer-events-none absolute -inset-px rounded-2xl opacity-100" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#ff7a00]/5 via-transparent to-transparent pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#E8264A]/5 via-transparent to-transparent pointer-events-none" />
 
             {/* Shine sweep beam */}
             <div className="shine-beam" />
 
-            <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gradient-to-r from-[#ff7a00] to-amber-500 text-white text-[10px] font-accent font-black py-1.5 px-5 tracking-[0.22em] rounded-full uppercase shadow-[0_4px_15px_rgba(255,122,0,0.4)]">
+            <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gradient-to-r from-[#E8264A] to-[#1E6FD9] text-white text-[10px] font-accent font-black py-1.5 px-5 tracking-[0.22em] rounded-full uppercase shadow-[0_4px_15px_rgba(232,38,74,0.4)]">
               MOST POPULAR
             </span>
 
             <div>
               <div className="flex justify-between items-start mt-2">
                 <div>
-                  <span className="font-accent text-xs font-bold text-[#ff7a00] uppercase tracking-widest block">PREMIUM ⭐</span>
+                  <span className="font-accent text-xs font-bold text-[#E8264A] uppercase tracking-widest block">PREMIUM ⭐</span>
                   <span className="mt-1 font-accent text-neutral-300 text-xs block">Most Chosen Plan</span>
                 </div>
-                <div className="premium-icon-glow w-10 h-10 rounded-full bg-[#ff7a00]/10 flex items-center justify-center text-[#ff7a00] shadow-[0_0_15px_rgba(255,122,0,0.2)]">
+                <div className="premium-icon-glow w-10 h-10 rounded-full bg-[#1E6FD9]/10 flex items-center justify-center text-[#1E6FD9] shadow-[0_0_15px_rgba(30,111,217,0.2)]">
                   <i className="fa-solid fa-crown text-base" />
                 </div>
               </div>
@@ -482,31 +482,31 @@ export default function MembershipRedesign({ billingCycle, setBillingCycle, open
 
               <ul ref={premiumFeaturesRef} className="space-y-4">
                 <li className="flex items-center gap-3 text-sm text-neutral-200">
-                  <span className="pricing-check-bullet bg-[#ff7a00]/20 border-[#ff7a00]/50"><i className="fa-solid fa-check text-xs text-[#ff7a00]" /></span>
+                  <span className="pricing-check-bullet bg-[#E8264A]/20 border-[#E8264A]/50"><i className="fa-solid fa-check text-xs text-[#E8264A]" /></span>
                   24/7 Gym Access
                 </li>
                 <li className="flex items-center gap-3 text-sm text-neutral-200">
-                  <span className="pricing-check-bullet bg-[#ff7a00]/20 border-[#ff7a00]/50"><i className="fa-solid fa-check text-xs text-[#ff7a00]" /></span>
+                  <span className="pricing-check-bullet bg-[#E8264A]/20 border-[#E8264A]/50"><i className="fa-solid fa-check text-xs text-[#E8264A]" /></span>
                   Premium Strength Floor
                 </li>
                 <li className="flex items-center gap-3 text-sm text-neutral-200">
-                  <span className="pricing-check-bullet bg-[#ff7a00]/20 border-[#ff7a00]/50"><i className="fa-solid fa-check text-xs text-[#ff7a00]" /></span>
+                  <span className="pricing-check-bullet bg-[#E8264A]/20 border-[#E8264A]/50"><i className="fa-solid fa-check text-xs text-[#E8264A]" /></span>
                   Cardio & Free Weight Zones
                 </li>
                 <li className="flex items-center gap-3 text-sm text-neutral-200">
-                  <span className="pricing-check-bullet bg-[#ff7a00]/20 border-[#ff7a00]/50"><i className="fa-solid fa-check text-xs text-[#ff7a00]" /></span>
+                  <span className="pricing-check-bullet bg-[#E8264A]/20 border-[#E8264A]/50"><i className="fa-solid fa-check text-xs text-[#E8264A]" /></span>
                   Lockers & Showers Access
                 </li>
                 <li className="flex items-center gap-3 text-sm text-neutral-200">
-                  <span className="pricing-check-bullet bg-[#ff7a00]/20 border-[#ff7a00]/50"><i className="fa-solid fa-check text-xs text-[#ff7a00]" /></span>
+                  <span className="pricing-check-bullet bg-[#E8264A]/20 border-[#E8264A]/50"><i className="fa-solid fa-check text-xs text-[#E8264A]" /></span>
                   Free Dedicated Parking
                 </li>
-                <li className="flex items-center gap-3 text-sm text-[#ff7a00] font-bold">
-                  <span className="pricing-check-bullet bg-[#ff7a00]/35 border-[#ff7a00]"><i className="fa-solid fa-star text-xs text-white" /></span>
+                <li className="flex items-center gap-3 text-sm text-[#E8264A] font-bold">
+                  <span className="pricing-check-bullet bg-[#E8264A]/35 border-[#E8264A]"><i className="fa-solid fa-star text-xs text-white" /></span>
                   Group Classes Included
                 </li>
                 <li className="flex items-center gap-3 text-sm text-neutral-200">
-                  <span className="pricing-check-bullet bg-[#ff7a00]/20 border-[#ff7a00]/50"><i className="fa-solid fa-check text-xs text-[#ff7a00]" /></span>
+                  <span className="pricing-check-bullet bg-[#E8264A]/20 border-[#E8264A]/50"><i className="fa-solid fa-check text-xs text-[#E8264A]" /></span>
                   Monthly Fitness Assessment
                 </li>
               </ul>
@@ -514,7 +514,7 @@ export default function MembershipRedesign({ billingCycle, setBillingCycle, open
 
             <button
               onClick={() => openBookingModal("Premium Plan")}
-              className="mt-10 w-full py-4 bg-gradient-to-r from-[#ff7a00] to-amber-500 hover:brightness-110 text-white font-accent font-black tracking-widest text-xs transition-all uppercase cursor-pointer rounded-xl shadow-[0_4px_20px_rgba(255,122,0,0.3)] animate-breath"
+              className="mt-10 w-full py-4 bg-gradient-to-r from-[#E8264A] to-[#1E6FD9] hover:brightness-110 text-white font-accent font-black tracking-widest text-xs transition-all uppercase cursor-pointer rounded-xl shadow-[0_4px_20px_rgba(232,38,74,0.3)] animate-breath"
             >
               JOIN NOW
             </button>
@@ -533,7 +533,7 @@ export default function MembershipRedesign({ billingCycle, setBillingCycle, open
             <div className="shine-beam" />
 
             <div>
-              <span className="font-accent text-xs font-bold text-[#ff7a00] uppercase tracking-widest block">ELITE</span>
+              <span className="font-accent text-xs font-bold text-[#E8264A] uppercase tracking-widest block">ELITE</span>
               <span className="mt-1 font-accent text-neutral-400 text-xs block">Full Transformation Package</span>
               
               <div className="my-8 flex items-baseline">
@@ -558,8 +558,8 @@ export default function MembershipRedesign({ billingCycle, setBillingCycle, open
                   <span className="pricing-check-bullet"><i className="fa-solid fa-check text-xs" /></span>
                   All Group Classes Included
                 </li>
-                <li className="flex items-center gap-3 text-sm text-[#ff7a00] font-bold">
-                  <span className="pricing-check-bullet bg-[#ff7a00]/30 border-[#ff7a00]"><i className="fa-solid fa-dumbbell text-xs text-white" /></span>
+                <li className="flex items-center gap-3 text-sm text-[#E8264A] font-bold">
+                  <span className="pricing-check-bullet bg-[#E8264A]/30 border-[#E8264A]"><i className="fa-solid fa-dumbbell text-xs text-white" /></span>
                   8 PT Coach Slots / Month
                 </li>
                 <li className="flex items-center gap-3 text-sm text-neutral-300">
@@ -579,7 +579,7 @@ export default function MembershipRedesign({ billingCycle, setBillingCycle, open
 
             <button
               onClick={() => openBookingModal("Elite Plan")}
-              className="mt-10 w-full py-3.5 border border-[#ff7a00]/40 hover:border-[#ff7a00] hover:bg-[#ff7a00]/10 text-white font-accent font-black tracking-widest text-xs transition-all uppercase cursor-pointer rounded-xl"
+              className="mt-10 w-full py-3.5 border border-[#E8264A]/40 hover:border-[#E8264A] hover:bg-[#E8264A]/10 text-white font-accent font-black tracking-widest text-xs transition-all uppercase cursor-pointer rounded-xl"
             >
               GET ELITE
             </button>

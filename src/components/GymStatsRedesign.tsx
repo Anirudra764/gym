@@ -229,11 +229,11 @@ export default function GymStatsRedesign() {
 
       {/* Floating Orange Neon Light Streaks & Glows */}
       <div 
-        className="absolute top-1/2 left-1/4 -translate-y-1/2 w-[550px] h-[300px] bg-gradient-to-r from-orange-600/10 via-amber-500/5 to-transparent rounded-full blur-[150px] pointer-events-none select-none z-0 animate-slow-pulse"
+        className="absolute top-1/2 left-1/4 -translate-y-1/2 w-[550px] h-[300px] bg-gradient-to-r from-[#E8264A]/10 via-[#1E6FD9]/5 to-transparent rounded-full blur-[150px] pointer-events-none select-none z-0 animate-slow-pulse"
         style={{ transform: `translateY(${parallaxY}px)` }}
       />
       <div 
-        className="absolute top-1/3 right-10 w-[400px] h-[400px] bg-gradient-to-b from-[#FF7A00]/5 to-transparent rounded-full blur-[130px] pointer-events-none select-none z-0 animate-slow-float"
+        className="absolute top-1/3 right-10 w-[400px] h-[400px] bg-gradient-to-b from-[#E8264A]/5 to-transparent rounded-full blur-[130px] pointer-events-none select-none z-0 animate-slow-float"
         style={{ transform: `translateY(${parallaxY * -0.5}px)` }}
       />
 
@@ -268,10 +268,10 @@ export default function GymStatsRedesign() {
                   <div className="stats-radial-glow" />
 
                   {/* Icon with slight hover tilt */}
-                  <div className="relative mb-2 sm:mb-4 w-7 h-7 sm:w-10 sm:h-10 md:w-12 md:h-12 flex items-center justify-center rounded-full bg-neutral-950 border border-white/10 group-hover:bg-[#FF7A00]/10 group-hover:border-[#FF7A00]/30 transition-all duration-300">
-                    <i className={`${stat.icon} text-xs sm:text-sm md:text-lg text-neutral-400 group-hover:text-[#FF7A00] group-hover:rotate-12 transition-transform duration-500`} />
+                  <div className="relative mb-2 sm:mb-4 w-7 h-7 sm:w-10 sm:h-10 md:w-12 md:h-12 flex items-center justify-center rounded-full bg-neutral-950 border border-white/10 group-hover:bg-[#E8264A]/10 group-hover:border-[#E8264A]/30 transition-all duration-300">
+                    <i className={`${stat.icon} text-xs sm:text-sm md:text-lg text-neutral-400 group-hover:text-[#E8264A] group-hover:rotate-12 transition-transform duration-500`} />
                     {/* Tiny glowing dot on icon top-right */}
-                    <span className="absolute top-0.5 right-0.5 w-1.5 h-1.5 rounded-full bg-[#FF7A00] opacity-0 group-hover:opacity-100 transition-opacity duration-300 shadow-[0_0_8px_#FF7A00]" />
+                    <span className="absolute top-0.5 right-0.5 w-1.5 h-1.5 rounded-full bg-[#E8264A] opacity-0 group-hover:opacity-100 transition-opacity duration-300 shadow-[0_0_8px_#E8264A]" />
                   </div>
 
                   {/* Number Block with Highlight pulse capability */}
@@ -285,7 +285,7 @@ export default function GymStatsRedesign() {
                       {stat.isSpecialText ? stat.isSpecialText : "0"}
                     </span>
                     {!stat.isSpecialText && (
-                      <span className="font-bebas text-base sm:text-2xl md:text-3xl lg:text-4xl text-[#FF7A00] transition-colors ml-0.5 leading-none">
+                      <span className="font-bebas text-base sm:text-2xl md:text-3xl lg:text-4xl text-[#E8264A] transition-colors ml-0.5 leading-none">
                         {stat.suffix}
                       </span>
                     )}
@@ -297,8 +297,8 @@ export default function GymStatsRedesign() {
                   </span>
 
                   {/* Highlight/conversion tag badge */}
-                  <div className="mt-2 sm:mt-3.5 px-1.5 py-0.5 sm:px-3 sm:py-1 bg-neutral-950 border border-[#FF7A00]/20 rounded-full group-hover:border-[#FF7A00]/50 transition-all duration-300 shadow-md">
-                    <span className="font-accent text-[6px] sm:text-[8px] lg:text-[9px] font-black tracking-wider sm:tracking-widest text-[#FF7A00] uppercase block line-clamp-1">
+                  <div className="mt-2 sm:mt-3.5 px-1.5 py-0.5 sm:px-3 sm:py-1 bg-neutral-950 border border-[#1E6FD9]/20 rounded-full group-hover:border-[#1E6FD9]/50 transition-all duration-300 shadow-md">
+                    <span className="font-accent text-[6px] sm:text-[8px] lg:text-[9px] font-black tracking-wider sm:tracking-widest text-[#1E6FD9] uppercase block line-clamp-1">
                       {stat.conversionLabel}
                     </span>
                   </div>
@@ -309,10 +309,10 @@ export default function GymStatsRedesign() {
                 {!isLast && (
                   <div 
                     ref={(el) => { dividersRef.current[idx] = el; }}
-                    className="hidden sm:flex absolute right-[-4px] sm:right-[-8px] md:right-[-12px] lg:right-[-16px] w-[1.5px] h-16 sm:h-24 md:h-32 bg-gradient-to-b from-transparent via-[#FF7A00]/25 to-transparent z-20 origin-top pointer-events-none"
+                    className="hidden sm:flex absolute right-[-4px] sm:right-[-8px] md:right-[-12px] lg:right-[-16px] w-[1.5px] h-16 sm:h-24 md:h-32 bg-gradient-to-b from-transparent via-[#E8264A]/25 to-transparent z-20 origin-top pointer-events-none"
                   >
                     {/* Glowing node that animatedly passes down */}
-                    <div className="absolute top-0 left-1/2 -translate-x-1/2 w-1 h-1 rounded-full bg-[#FF7A00] shadow-[0_0_8px_#FF7A00] animate-divider-ping" />
+                    <div className="absolute top-0 left-1/2 -translate-x-1/2 w-1 h-1 rounded-full bg-[#E8264A] shadow-[0_0_8px_#E8264A] animate-divider-ping" />
                   </div>
                 )}
               </div>
